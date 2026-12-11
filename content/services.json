@@ -3,8 +3,6 @@
   "popular": [
     "generator",
     "bwts",
-    "fire-alarm",
-    "bridge-navigation",
     "plc-automation",
     "crane-deck-machinery"
   ],
@@ -316,74 +314,6 @@
       ]
     },
     {
-      "slug": "fire-alarm",
-      "popular": true,
-      "order": 4,
-      "icon": "fire",
-      "name_en": "Fire Alarm & Detection",
-      "name_tr": "Yangın Alarm & Algılama",
-      "kicker_en": "Autronica · Consilium · Notifier",
-      "kicker_tr": "Autronica · Consilium · Notifier",
-      "summary_en": "Loop faults, false alarms, detector head sensitivity, CO2/HI-FOG release matrix, PA/GA STI. SOLAS Ch. II-2 ready.",
-      "summary_tr": "Loop arızaları, yanlış alarm, dedektör hassasiyeti, CO2/HI-FOG salım matrisi, PA/GA STI. SOLAS Bölüm II-2 hazır.",
-      "metaTitle": "Marine Fire Alarm Service — Autronica, Consilium | Levent Marine",
-      "metaDescription": "Marine fire detection service. Autronica, Consilium, Notifier panels. Loop faults, false-alarm hunts, CO2 release logic, SOLAS Ch. II-2 prep. 24/7 worldwide.",
-      "seo_keywords": [
-        "marine fire alarm service",
-        "Autronica BS-100",
-        "Consilium Salwico",
-        "SOLAS fire detection",
-        "CO2 release test"
-      ],
-      "symptoms": [
-        "Autronica BS-100 zone fault, loop current outside 18–22 mA",
-        "Consilium Salwico CS3000 false alarms in galley",
-        "PA/GA STI below 0.5 in engine room (IEC 60849)",
-        "CO2 release pilot solenoid fails 24VDC continuity",
-        "Detector head sensitivity out of tolerance per maker chart",
-        "Loop short-to-earth after recent welding"
-      ],
-      "common_causes": [
-        "Loop shield discontinuity after hot work in cargo hold",
-        "Detector head soot loading beyond chamber threshold",
-        "Loudspeaker line short-to-ground after deck wash ingress",
-        "Pilot CO2 cylinder pressure below 50 bar"
-      ],
-      "tools": [
-        "Autronica AutroMaster service laptop & loop analyser",
-        "Consilium SW3000 service tool",
-        "B&K 2270 sound level analyser with STI/STIPA module",
-        "Solo 330 functional smoke/heat tester pole",
-        "Cal gas: CH4 50% LEL, H2S 10 ppm, CO 100 ppm"
-      ],
-      "related_supply_categories": [
-        "fire-detectors",
-        "co2-solenoids",
-        "pa-ga-amps",
-        "loop-cable"
-      ],
-      "faqs": [
-        {
-          "question_en": "Which fire panel makers do we service?",
-          "question_tr": "Hangi fire panel markalarına servis veriyoruz?",
-          "answer_en": "Autronica BS-100 and AutroSafe IFG, Consilium Salwico CS3000 and CS4000, Notifier marine, Tyco Marioff (where the loop architecture applies), Minimax (passenger ships). Service tools for the first three on every dispatch.",
-          "answer_tr": "Autronica BS-100 ve AutroSafe IFG, Consilium Salwico CS3000 ve CS4000, Notifier marine, Tyco Marioff (loop mimarisi uygun olduğunda), Minimax (yolcu gemileri). İlk üçünün service araçları her dispatch'te yanımızda."
-        },
-        {
-          "question_en": "How long does a typical false-alarm attendance take?",
-          "question_tr": "Tipik bir false-alarm attendance ne kadar sürer?",
-          "answer_en": "Three to six hours from boarding to class report. Contamination cases run longer (every head in the suspect zone and adjacent zones gets tested). Loop earth faults are typically shorter.",
-          "answer_tr": "Boarding'den class raporuna kadar üç ila altı saat. Contamination vakaları daha uzun sürer (şüpheli zone ve komşu zone'lardaki her detektör test edilir). Loop earth fault'ları tipik olarak daha kısa."
-        },
-        {
-          "question_en": "Can we cover SOLAS Ch.II-2 annual survey at the same attendance?",
-          "question_tr": "SOLAS Ch.II-2 yıllık survey'i aynı attendance'ta yapabilir miyiz?",
-          "answer_en": "Yes. We coordinate the annual fire-detection survey with the root-cause attendance and produce a single combined class report. Surveyors prefer this — one visit, one signature, fewer port days lost.",
-          "answer_tr": "Evet. Yıllık fire-detection survey'ini root-cause attendance ile koordine eder ve tek bir birleşik class raporu üretiriz. Surveyor'lar bunu tercih eder — tek ziyaret, tek imza, daha az port-day kaybı."
-        }
-      ]
-    },
-    {
       "slug": "engine-room-alarm",
       "popular": false,
       "order": 5,
@@ -445,73 +375,6 @@
           "question_tr": "Tipik bir alarm araştırması ne kadar sürer?",
           "answer_en": "Three to five hours alongside for a standard alarm-flood investigation — log analysis, sensor calibration check, transmitter calibration, alarm rationalisation per EEMUA 191. Re-programming the IAS takes longer and is scheduled separately.",
           "answer_tr": "Standart alarm-flood araştırması için alongside üç ila beş saat — log analizi, sensör kalibrasyon kontrolü, transmitter kalibrasyonu, EEMUA 191'e göre alarm rasyonalizasyonu. IAS'i yeniden programlama daha uzun sürer ve ayrı planlanır."
-        }
-      ]
-    },
-    {
-      "slug": "bridge-navigation",
-      "popular": true,
-      "order": 6,
-      "icon": "radar",
-      "name_en": "Bridge Navigation",
-      "name_tr": "Köprü Navigasyon",
-      "kicker_en": "Radar · ECDIS · Gyro · Autopilot",
-      "kicker_tr": "Radar · ECDIS · Cayro · Otopilot",
-      "summary_en": "Furuno, JRC, Sperry, Raytheon Anschütz. Magnetron weak echo, ECDIS freezes, gyro alignment, autopilot rudder hunt.",
-      "summary_tr": "Furuno, JRC, Sperry, Raytheon Anschütz. Zayıf radar yankısı, ECDIS donmaları, cayro hizalama, otopilot dümen salınımı.",
-      "metaTitle": "Marine Bridge Navigation Service — Radar, ECDIS, Gyro | Levent Marine",
-      "metaDescription": "Marine bridge equipment service. Radar magnetron, ECDIS faults, gyro alignment, autopilot tuning. Furuno, JRC, Sperry, Raytheon. 24/7 worldwide.",
-      "seo_keywords": [
-        "marine radar service",
-        "Furuno FAR-2228",
-        "JRC ECDIS",
-        "Sperry gyro alignment",
-        "autopilot rudder hunt"
-      ],
-      "symptoms": [
-        "Furuno FAR-2228 weak echo, magnetron current below 1.5 mA",
-        "JRC JAN-9201 ECDIS frozen during ENC update",
-        "Sperry NaviGat 4000 gyro heading offset 3° from GPS COG",
-        "Autopilot rudder hunting ±2° on calm sea",
-        "AIS Class A intermittent target loss",
-        "Echo sounder ghost echoes under 20 m"
-      ],
-      "common_causes": [
-        "Magnetron end-of-life after 3000+ hours",
-        "ECDIS HDD bad sectors or RAM ECC errors",
-        "Gyro support gimbal bearing wear",
-        "Salt corrosion on AIS antenna N-connector"
-      ],
-      "tools": [
-        "Bird 4304A through-line wattmeter & 50 Ω dummy load",
-        "Anritsu MS2720T spectrum analyser",
-        "Furuno FSV & JRC service terminal",
-        "Actisense NGT-1 NMEA protocol analyser"
-      ],
-      "related_supply_categories": [
-        "magnetrons",
-        "ecdis-spares",
-        "gyro-bearings",
-        "ais-antennas"
-      ],
-      "faqs": [
-        {
-          "question_en": "Which bridge equipment makers do you service?",
-          "question_tr": "Hangi köprü ekipmanı markalarına servis veriyorsunuz?",
-          "answer_en": "Furuno FAR-2xx7 and FAR-3xx0 radars, FR-21x5 series, JRC JAN-9201/7201 ECDIS, JMA-3300/5300/9100 radars, Sperry NaviGat 4000 and Standard 30 MF gyros, Raytheon Anschutz NP-2025/NP-5500 autopilots, Furuno FA-170 and JRC JHS-183 AIS Class A. We resolve NMEA 0183, IEC 61162-1/-2 talker-listener mismatches and NMEA 2000 backbone faults using a Actisense NMEA Reader and a USB-to-RS422 line monitor.",
-          "answer_tr": "Furuno FAR-2xx7 ve FAR-3xx0 radarlar, FR-21x5 serisi, JRC JAN-9201/7201 ECDIS, JMA-3300/5300/9100 radarlar, Sperry NaviGat 4000 ve Standard 30 MF cayrolar, Raytheon Anschutz NP-2025/NP-5500 otopilotlar, Furuno FA-170 ve JRC JHS-183 AIS Class A. NMEA 0183, IEC 61162-1/-2 talker-listener uyuşmazlıkları ve NMEA 2000 backbone arızalarını Actisense NMEA Reader ve USB-RS422 line monitor ile çözüyoruz."
-        },
-        {
-          "question_en": "How long does a typical bridge navigation attendance take?",
-          "question_tr": "Tipik bir köprü navigasyon müdahalesi ne kadar sürüyor?",
-          "answer_en": "A single-symptom call (one radar tx not radiating, one ECDIS frozen, one autopilot drift) is two to four hours alongside. A full bridge integration check after a yard period or a master-gyro swap runs eight to twelve hours, including sea-trial heading verification on a Pelorus compared to the magnetic compass. We bring a Furuno service dongle, JRC maintenance laptop image and a spare set of magnetrons in common 9 GHz ratings on request.",
-          "answer_tr": "Tek semptomlu çağrı (bir radar tx radyasyon vermiyor, bir ECDIS donmuş, bir otopilot drift) gemide 2-4 saat. Yard dönüşü veya master-gyro değişimi sonrası tam bridge integration kontrolü 8-12 saat; Pelorus ile manyetik pusulaya karşı sea-trial heading doğrulaması dahil. Talep üzerine Furuno servis dongle, JRC maintenance laptop image ve yaygın 9 GHz magnetron yedeklerini getiriyoruz."
-        },
-        {
-          "question_en": "Can you attend the annual class survey on the bridge equipment with the surveyor?",
-          "question_tr": "Köprü ekipmanının yıllık klas surveyini surveyor ile birlikte yapabiliyor musunuz?",
-          "answer_en": "Yes. We routinely attend with DNV, BV, ABS, Lloyd's Register, ClassNK, RINA, TL and IRS surveyors for the annual navigation and radio item. We pre-flight radar performance monitor checks, ECDIS chart corrections vs. NM week, gyro error logbook entries and autopilot self-test before the surveyor steps on the bridge, so the witnessing itself takes about ninety minutes and the certificate is endorsed the same call.",
-          "answer_tr": "Evet. DNV, BV, ABS, Lloyd's Register, ClassNK, RINA, TL ve IRS surveyorları ile yıllık navigation ve radio kalemini düzenli olarak birlikte yapıyoruz. Radar performance monitor kontrolleri, ECDIS chart corrections vs. NM haftası, cayro hata logbook girdileri ve autopilot self-test'leri surveyor köprüde olmadan önce ön-test ediyoruz; böylece witness işlemi yaklaşık 90 dakika sürüyor ve sertifika aynı ziyarette onaylanıyor."
         }
       ]
     },
@@ -1339,69 +1202,6 @@
           "question_tr": "APT sertifikası ayrı bir surveyor ziyareti olmadan klas tarafından kabul edilir mi?",
           "answer_en": "Yes. Levent Marine is an independent service provider; the APT certificate we issue carries the OEM software version, capsule serial numbers, microphone calibration trace and is in the format DNV, BV, ABS, Lloyd's Register, ClassNK, RINA, TL and IRS accept toward the Safety Equipment Certificate VDR item without a separate class attendance. The certificate is valid for twelve months from the test date and is auto-mailed to the operator and the flag administration on completion.",
           "answer_tr": "Evet. Levent Marine bağımsız bir servis sağlayıcısıdır; düzenlediğimiz APT sertifikası OEM yazılım versiyonu, kapsül seri numaraları, mikrofon kalibrasyon iz kaydını taşır ve ayrı bir klas ziyareti gerekmeksizin Safety Equipment Certificate VDR kalemine yönelik DNV, BV, ABS, Lloyd's Register, ClassNK, RINA, TL ve IRS tarafından kabul edilen formattadır. Sertifika test tarihinden itibaren 12 ay geçerlidir ve tamamlandığında operatöre ve bayrak idaresine otomatik olarak postalanır."
-        }
-      ]
-    },
-    {
-      "slug": "smoke-detection",
-      "popular": false,
-      "order": 20,
-      "icon": "fire",
-      "name_en": "Smoke Detection",
-      "name_tr": "Duman Algılama",
-      "kicker_en": "Ionisation · Optical · Heat-rate",
-      "kicker_tr": "İyonizasyon · Optik · Isı hızı",
-      "summary_en": "Standalone smoke detection systems — sensitivity drift, beam-detector misalignment, sampling-line blockage. SOLAS / Class compliant test logs.",
-      "summary_tr": "Bağımsız duman algılama sistemleri — hassasiyet kayması, ışın dedektör hizasızlığı, örnekleme hattı tıkanması. SOLAS / Class uyumlu test kayıtları.",
-      "metaTitle": "Marine Smoke Detection Service — Sensitivity & Class Test | Levent Marine",
-      "metaDescription": "Marine smoke detection service — ionisation, optical, beam, aspirating systems. Sensitivity calibration, beam realignment, sampling-line clearance, class-witnessed test logs.",
-      "seo_keywords": [
-        "marine smoke detection",
-        "ionisation detector calibration",
-        "beam detector alignment",
-        "aspirating smoke detection"
-      ],
-      "symptoms": [
-        "Ionisation detector test card shows >20% sensitivity drift",
-        "Beam detector loses signal after the vessel rolls heavily",
-        "Aspirating sampling line clogged with cargo dust",
-        "False alarms only when galley fan is running"
-      ],
-      "common_causes": [
-        "Detector head dust loading beyond chamber threshold",
-        "Beam path misalignment after hot work nearby",
-        "Sampling pipe pin-hole blockage",
-        "Pressure differential through the protected space changed"
-      ],
-      "tools": [
-        "Manufacturer calibration kit (Solo 330 + Solo C3 test cap)",
-        "Beam alignment laser",
-        "Sampling-line flow meter",
-        "Class-witnessed test report template"
-      ],
-      "related_supply_categories": [
-        "fire-detectors",
-        "beam-detectors",
-        "aspirating-tubing"
-      ],
-      "faqs": [
-        {
-          "question_en": "Which smoke-detection technologies and brands do you service?",
-          "question_tr": "Hangi duman alarm teknolojilerini ve markalarını servisliyorsunuz?",
-          "answer_en": "Consilium Salwico, Autronica BS-100, Thorn Marine and Notifier addressable loops with ionisation, optical (photoelectric) and beam detectors, plus Wagner Titanus and VESDA-E aspirating systems on cargo and machinery spaces. We test sensitivity drift with the manufacturer's hand-held service tool (e.g. Consilium SMT-2), clear sampling-line blockages with reverse air-purge, and verify zone addressing on the loop with a Fluke 87V and the panel's diagnostic menu.",
-          "answer_tr": "Consilium Salwico, Autronica BS-100, Thorn Marine ve Notifier adresli loop'lar; iyonizasyon, optik (fotoelektrik) ve beam dedektörler, ayrıca kargo ve makine sahalarında Wagner Titanus ve VESDA-E aspirating sistemler. İmalatçının el tipi servis aleti ile (örn. Consilium SMT-2) hassasiyet drift'i test ediyoruz, sampling line tıkanıklıklarını ters hava purge ile açıyoruz ve loop üzerinde zone adreslemesini Fluke 87V ve panelin diagnostic menüsü ile doğruluyoruz."
-        },
-        {
-          "question_en": "How long does a full smoke-detection system test take?",
-          "question_tr": "Tam bir duman alarm sistem testi ne kadar sürüyor?",
-          "answer_en": "On a mid-size bulker with 120-160 addressable detectors, a full point-to-point test using smoke aerosol and the panel log takes eight to ten hours over a watch. Aspirating system sensitivity verification with calibrated smoke and flow-test of each sampling pipe adds two to four hours. We disable cross-trips to general alarm and CO2 release at the panel during testing with the Chief Officer's sign-off and restore them with a witnessed end-to-end test before leaving.",
-          "answer_tr": "Orta boy bir bulker'da 120-160 adresli dedektör ile duman aerosol ve panel log kullanılarak tam point-to-point testi bir vardiya boyunca 8-10 saat. Kalibre duman ile aspirating sistem hassasiyet doğrulaması ve her sampling boru için flow testi 2-4 saat ekler. Test sırasında panelden general alarm ve CO2 release'e cross-trip'leri Chief Officer onayı ile devre dışı bırakıyoruz ve ayrılmadan witness'lanan end-to-end test ile geri yüklüyoruz."
-        },
-        {
-          "question_en": "Is the smoke-detection report acceptable to class and flag?",
-          "question_tr": "Duman alarm raporu klas ve bayrak tarafından kabul edilir mi?",
-          "answer_en": "Yes. The report references SOLAS Ch II-2 Reg. 7 and FSS Code Ch 9, lists each addressable point with detector type, sensitivity reading, pass/fail and date of last replacement, and is in the format DNV, BV, ABS, Lloyd's Register, ClassNK, RINA, TL and IRS surveyors expect for the annual / renewal Safety Construction survey item. Service tool calibration certificate and aspirating flow-test print are annexed.",
-          "answer_tr": "Evet. Rapor SOLAS Ch II-2 Reg. 7 ve FSS Code Ch 9'a referans verir, her adresli noktayı dedektör tipi, hassasiyet okuması, pass/fail ve son değişim tarihi ile listeler ve DNV, BV, ABS, Lloyd's Register, ClassNK, RINA, TL ve IRS surveyorlarının yıllık / yenileme Safety Construction survey kalemi için beklediği formattadır. Servis aleti kalibrasyon sertifikası ve aspirating flow-test çıktısı eklenir."
         }
       ]
     },
