@@ -13,7 +13,6 @@ export const SERVICE_IMAGE: Record<string, string> = {
   'bwts':                 '/services/bwts.webp',
   'engine-room-alarm':    '/services/condition.webp',
   'crane-deck-machinery': '/services/cranes.webp',
-  'fire-alarm':           '/services/firealarm.webp',
   'generator':            '/services/gensyc.webp',
   'ac-dc-motor':          '/services/motor.webp',
   'plc-automation':       '/services/plc.webp',
