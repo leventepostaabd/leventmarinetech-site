@@ -97,7 +97,7 @@ export const DEFAULT_SETTINGS: CompanySettings = {
   address: '32 N Gould St, Sheridan, WY 82801, USA',
   ein: null,
   email: 'info@leventmarinetech.com',
-  phone: '+1 619 384 04 03',
+  phone: '+1 305 342 0328',
   website: 'www.leventmarinetech.com',
   bank_beneficiary: null, bank_name: null, bank_account: null, bank_routing: null,
   bank_routing_ach: null, bank_routing_wire: null, bank_swift: null, bank_intermediary: null, bank_address: null,
