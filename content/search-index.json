@@ -250,16 +250,6 @@
     "priority": 75
   },
   {
-    "id": "prod-consilium-salwico-input-card",
-    "type": "product",
-    "title": "Consilium Salwico CS4000 Detector Loop Card",
-    "subtitle": "Consilium · CS4000-DLC-V2",
-    "href": "/supply/product/consilium-salwico-cs4000-card",
-    "keywords": "consilium cs4000-dlc-v2 cs4000-loop-card cs-dlc alarm-monitoring fire-detection consilium salwico addressable loop-card engine room fire detection loop cargo hold smoke sampling extension accommodation deck loops consilium salwico cs4000 detector loop card",
-    "category": "product",
-    "priority": 60
-  },
-  {
     "id": "prod-praxis-selma-mk2",
     "type": "product",
     "title": "Praxis Selma Mk2 Alarm Distribution Unit",
@@ -450,16 +440,6 @@
     "priority": 70
   },
   {
-    "id": "svc-fire-alarm",
-    "type": "service",
-    "title": "Fire Alarm & Detection",
-    "subtitle": "Autronica · Consilium · Notifier · Autronica BS-100 zone fault, loop current outside 18–22 mA · Consilium Salwico CS3000 false alarms in galley · PA/GA STI below 0.5 in engine room (IEC 60849)",
-    "href": "/services/fire-alarm",
-    "keywords": "fire alarm detection autronica · consilium · notifier marine fire alarm service autronica bs-100 consilium salwico solas fire detection co2 release test autronica bs-100 zone fault loop current outside 18 22 ma consilium salwico cs3000 false alarms in galley pa ga sti below 0 5 in engine room iec 60849 co2 release pilot solenoid fails 24vdc continuity loop shield discontinuity after hot work in cargo hold detector head soot loading beyond chamber threshold",
-    "category": "service",
-    "priority": 75
-  },
-  {
     "id": "svc-engine-room-alarm",
     "type": "service",
     "title": "Engine Room Alarm / Monitoring",
@@ -468,16 +448,6 @@
     "keywords": "engine room alarm monitoring ams · extension alarm · dead-man ams alarm ship engine room monitoring praxis megachief kongsberg k-chief dead-man alarm alarm flood 10 alarms per 10 min eemua 191 breach praxis megachief hmi black screen after hours pt100 transmitter reads 0 on full tank extension alarm to cabin not triggering hmi graphics card thermal failure pt100 transmitter calibration drift beyond 0 5",
     "category": "service",
     "priority": 70
-  },
-  {
-    "id": "svc-bridge-navigation",
-    "type": "service",
-    "title": "Bridge Navigation",
-    "subtitle": "Radar · ECDIS · Gyro · Autopilot · Furuno FAR-2228 weak echo, magnetron current below 1.5 mA · JRC JAN-9201 ECDIS frozen during ENC update · Sperry NaviGat 4000 gyro heading offset 3° from GPS COG",
-    "href": "/services/bridge-navigation",
-    "keywords": "bridge navigation radar · ecdis · gyro · autopilot marine radar service furuno far-2228 jrc ecdis sperry gyro alignment autopilot rudder hunt furuno far-2228 weak echo magnetron current below 1 5 ma jrc jan-9201 ecdis frozen during enc update sperry navigat 4000 gyro heading offset 3 from gps cog autopilot rudder hunting 2 on calm sea magnetron end-of-life after 3000 hours ecdis hdd bad sectors or ram ecc errors",
-    "category": "service",
-    "priority": 75
   },
   {
     "id": "svc-gmdss-communication",
@@ -606,16 +576,6 @@
     "subtitle": "Bridge VDR · Engine room CCTV · Cargo cam · VDR annual test fails on bridge audio channel · Engine room CCTV image black on camera 3 · NVR retention period below 30 days",
     "href": "/services/cctv-vdr",
     "keywords": "cctv vdr bridge vdr · engine room cctv · cargo cam vdr annual test furuno vr-7000 marine cctv danelec vdr nvr retention ship vdr annual test fails on bridge audio channel engine room cctv image black on camera 3 nvr retention period below 30 days vdr battery backup discharge test fails aged bridge microphone salt-corroded camera connector",
-    "category": "service",
-    "priority": 70
-  },
-  {
-    "id": "svc-smoke-detection",
-    "type": "service",
-    "title": "Smoke Detection",
-    "subtitle": "Ionisation · Optical · Heat-rate · Ionisation detector test card shows >20% sensitivity drift · Beam detector loses signal after the vessel rolls heavily · Aspirating sampling line clogged with cargo dust",
-    "href": "/services/smoke-detection",
-    "keywords": "smoke detection ionisation · optical · heat-rate marine smoke detection ionisation detector calibration beam detector alignment aspirating smoke detection ionisation detector test card shows 20 sensitivity drift beam detector loses signal after the vessel rolls heavily aspirating sampling line clogged with cargo dust false alarms only when galley fan is running detector head dust loading beyond chamber threshold beam path misalignment after hot work nearby",
     "category": "service",
     "priority": 70
   },
