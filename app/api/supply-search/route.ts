@@ -43,7 +43,8 @@ export async function GET(req: Request) {
   const limitRaw = parseInt(url.searchParams.get('limit') ?? '24', 10);
   const limit = Number.isFinite(limitRaw) ? Math.min(Math.max(limitRaw, 1), 50) : 24;
 
-  if (!q || q.length < 2) {
+  const excludedBrand = /consilium|salwico/i;
+  if (!q || q.length < 2 || excludedBrand.test(`${q} ${brand ?? ''}`)) {
     return NextResponse.json({ q, results: [] });
   }
 
@@ -54,6 +55,7 @@ export async function GET(req: Request) {
   const map = new Map<string, FlatItem>();
   for (const bucket of buckets) {
     for (const r of bucket.results) {
+      if (excludedBrand.test(`${r.brand ?? ''} ${r.name ?? ''} ${r.description ?? ''} ${r.partNumber ?? ''}`)) continue;
       const item: FlatItem = { ...r, _src: bucket.source };
       const k = dedupeKey(item);
       if (!k) continue;
