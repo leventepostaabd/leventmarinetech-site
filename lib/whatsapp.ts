@@ -7,8 +7,9 @@
  * (industry benchmark).
  */
 
-const PHONE = '16193840403';
-const BASE = `https://wa.me/${PHONE}`;
+import { SITE } from './site';
+
+const BASE = SITE.whatsapp;
 
 export type WhatsAppCtx = {
   /** UI language for the template. Defaults to English. */
