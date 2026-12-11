@@ -85,7 +85,7 @@ export default function ServiceChannelTabs({ locale }: { locale: Locale }) {
               {t('Call / WhatsApp', 'Ara / WhatsApp')}
             </div>
             <div className="mt-0.5 hidden text-[10.5px] text-ink-subtle sm:block">
-              +1 619 384 04 03
+              +1 305 342 0328
             </div>
           </div>
         </div>
