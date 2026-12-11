@@ -78,23 +78,6 @@
         "de": "Hauptschalttafel, Notschalttafel, ACB-Primäreinspeisung, PMS-Lastverteilung, Blackout-Wiederherstellung, Kuppelschalter-Selektivität (bus-tie)."
       }
     },
-    "fire-alarm": {
-      "name": {
-        "el": "Πυρανίχνευση & Συναγερμός Πυρκαγιάς",
-        "es": "Alarma y Detección de Incendios",
-        "de": "Feuermelde- & Branderkennungsanlage"
-      },
-      "kicker": {
-        "el": "Autronica · Consilium · Notifier",
-        "es": "Autronica · Consilium · Notifier",
-        "de": "Autronica · Consilium · Notifier"
-      },
-      "summary": {
-        "el": "Βλάβες βρόχου, ψευδείς συναγερμοί, ευαισθησία κεφαλής ανιχνευτή, μήτρα απελευθέρωσης CO2/HI-FOG, STI του PA/GA. Έτοιμο για SOLAS Κεφ. II-2.",
-        "es": "Fallos de lazo, falsas alarmas, sensibilidad de la cabeza del detector, matriz de descarga CO2/HI-FOG, STI de PA/GA. Conforme a SOLAS Cap. II-2.",
-        "de": "Schleifenfehler, Fehlalarme, Empfindlichkeit der Melderköpfe, CO2/HI-FOG-Auslösematrix, STI der PA/GA. Bereit für SOLAS Kap. II-2."
-      }
-    },
     "engine-room-alarm": {
       "name": {
         "el": "Συναγερμός / Επιτήρηση Μηχανοστασίου",
@@ -110,23 +93,6 @@
         "el": "Πίνακες AMS (Praxis, Kongsberg, NORIS), dead-man μηχανικού, συναγερμός επέκτασης, βαθμονόμηση αισθητήρων σε βρόχους PT100 / 4–20 mA.",
         "es": "Paneles AMS (Praxis, Kongsberg, NORIS), dead-man del maquinista, alarma de extensión, calibración de sensores en lazos PT100 / 4–20 mA.",
         "de": "AMS-Panels (Praxis, Kongsberg, NORIS), Dead-man des Ingenieurs, Erweiterungsalarm, Sensorkalibrierung an PT100- / 4–20-mA-Schleifen."
-      }
-    },
-    "bridge-navigation": {
-      "name": {
-        "el": "Ναυτιλία Γέφυρας",
-        "es": "Navegación del Puente",
-        "de": "Brückennavigation"
-      },
-      "kicker": {
-        "el": "Radar · ECDIS · Γυροσκόπιο · Αυτόματος πλοηγός",
-        "es": "Radar · ECDIS · Girocompás · Piloto automático",
-        "de": "Radar · ECDIS · Kreiselkompass · Autopilot"
-      },
-      "summary": {
-        "el": "Furuno, JRC, Sperry, Raytheon Anschütz. Ασθενής ηχώ μάγνητρον, παγώματα ECDIS, ευθυγράμμιση γυροσκοπίου, ταλάντωση πηδαλίου αυτόματου πλοηγού.",
-        "es": "Furuno, JRC, Sperry, Raytheon Anschütz. Eco débil del magnetrón, bloqueos del ECDIS, alineación del girocompás, oscilación del timón del piloto automático.",
-        "de": "Furuno, JRC, Sperry, Raytheon Anschütz. Schwaches Magnetron-Echo, ECDIS-Abstürze, Kreiselkompass-Ausrichtung, Ruderpendeln des Autopiloten."
       }
     },
     "gmdss-communication": {
@@ -348,23 +314,6 @@
         "el": "Ετήσια δοκιμή απόδοσης VDR, εγγραφή καναλιού ήχου γέφυρας, CCTV μηχανοστασίου και κυτών φορτίου, έλεγχος περιόδου διατήρησης NVR.",
         "es": "Prueba anual de rendimiento del VDR, grabación del canal de audio del puente, CCTV de la sala de máquinas y de las bodegas de carga, auditoría del período de retención del NVR.",
         "de": "Jährliche VDR-Leistungsprüfung, Aufzeichnung des Brücken-Audiokanals, CCTV in Maschinenraum und Laderäumen, Prüfung der NVR-Aufbewahrungsdauer."
-      }
-    },
-    "smoke-detection": {
-      "name": {
-        "el": "Ανίχνευση Καπνού",
-        "es": "Detección de Humo",
-        "de": "Raucherkennung"
-      },
-      "kicker": {
-        "el": "Ιονισμού · Οπτικός · Θερμικού ρυθμού",
-        "es": "Ionización · Óptico · Termovelocimétrico",
-        "de": "Ionisation · Optisch · Wärmedifferential"
-      },
-      "summary": {
-        "el": "Αυτόνομα συστήματα ανίχνευσης καπνού — ολίσθηση ευαισθησίας, κακή ευθυγράμμιση ανιχνευτή δέσμης, απόφραξη γραμμής δειγματοληψίας. Αρχεία δοκιμών συμβατά με SOLAS / Class.",
-        "es": "Sistemas autónomos de detección de humo — deriva de sensibilidad, desalineación del detector de haz, obstrucción de la línea de muestreo. Registros de prueba conformes a SOLAS / Class.",
-        "de": "Eigenständige Raucherkennungssysteme — Empfindlichkeitsdrift, Fehlausrichtung des Linienmelders, Verstopfung der Ansaugleitung. SOLAS-/Class-konforme Prüfprotokolle."
       }
     },
     "water-mist-system": {
