@@ -2,6 +2,7 @@
 
 import { useEffect, useState } from 'react';
 import ListRfqModal from './ListRfqModal';
+import { SITE } from '@/lib/site';
 import { whatsappUrl } from '@/lib/whatsapp';
 
 /**
@@ -146,7 +147,7 @@ export default function SourcingChannelTabs({ locale }: { locale: Locale }) {
                 {t('Call / WhatsApp', 'Ara / WhatsApp')}
               </div>
               <div className="hidden sm:block text-[10.5px] text-ink-subtle mt-0.5">
-                +1 619 384 04 03
+                {SITE.phone}
               </div>
             </div>
           </div>
