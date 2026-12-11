@@ -112,7 +112,7 @@
           "vesselTypes": [
             "LNG carriers"
           ],
-          "notes": "ESD, gas detection and IT-system electrical; ex-zone certification required."
+          "notes": "General electrical equipment sourcing; applicable certification required."
         },
         {
           "name": "Black Falcon Cruise Terminal",
@@ -397,10 +397,6 @@
         {
           "title": "Cargo-pump VFD trip on a chemical parcel tanker at Vopak Bayport",
           "summary": "Stainless cargo pump VFD trips on overcurrent during stripping. We thermographically scan the drive cabinet, identify a degraded DC-link capacitor bank, replace with OEM-equivalent ABB/Danfoss components, and verify harmonic distortion against the vessel's network analyzer log. Cargo resumes without breaking inert atmosphere."
-        },
-        {
-          "title": "Fire detection loop fault flagged by USCG PSC at Barbours Cut",
-          "summary": "PSC officer logs a SOLAS Ch.II-2 deficiency on a feeder containership: addressable fire-detection loop reporting intermittent shorts. We isolate the faulted branch, replace water-ingressed detectors in two cargo-hold zones, recommission the panel (Consilium/Autronica/Salwico), and prepare the rectification letter the master needs for PSC clearance before sailing."
         }
       ],
       "usdInvoicing": "Our Wyoming-registered US entity issues USD invoices directly to operators, P&I clubs, and US agents under W-9; we accept ACH, wire, and credit card. Crew, parts, and tooling movements through CBP and USCG Sector Houston-Galveston are handled with TWIC-cleared personnel and pre-cleared spare-parts manifests.",
@@ -454,7 +450,7 @@
           "vesselTypes": [
             "Post-Panamax container ships"
           ],
-          "notes": "Reefer plug, bow thruster and bridge nav attendance."
+          "notes": "Reefer plug and bow thruster attendance."
         },
         {
           "name": "Talleyrand Marine Terminal",
@@ -722,7 +718,7 @@
             "Neo-Panamax container ships",
             "Caribbean feeders"
           ],
-          "notes": "Reefer plug, BWTS and bridge nav attendance."
+          "notes": "Reefer plug and BWTS attendance."
         }
       ],
       "scenarios": [
