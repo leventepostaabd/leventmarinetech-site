@@ -180,9 +180,9 @@ export default function ServiceWizardClient({
               rel="noopener"
               className="btn-accent btn-md"
             >
-              WhatsApp US (+1 619 384 0403)
+              WhatsApp US (+1 305 342 0328)
             </a>
-            <a href="tel:+16193840403" className="btn-ghost btn-md">
+            <a href="tel:+13053420328" className="btn-ghost btn-md">
               {t('wizard.callNow')}
             </a>
             <Link href="/services" className="btn-ghost btn-md">
