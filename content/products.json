@@ -41,16 +41,66 @@
       "summary_tr": "Class ve SOLAS uyumlu, gemiye özel elektrik, seyir, haberleşme, otomasyon ve emniyet sistemleri.",
       "icon": "ship",
       "subcategories": [
-        { "slug": "radar-navigation",      "name_en": "Radar & Bridge Navigation",   "name_tr": "Radar & Köprü Üstü Seyir",       "hint_en": "Furuno, JRC, Sperry — magnetrons, antennas, ECDIS, gyro" },
-        { "slug": "gmdss-communication",   "name_en": "GMDSS & Communication",        "name_tr": "GMDSS & Haberleşme",             "hint_en": "Sailor, JRC, Jotron — INMARSAT, MF/HF, EPIRB, SART" },
-        { "slug": "fire-safety-detection", "name_en": "Fire Detection & Safety",      "name_tr": "Yangın Algılama & Güvenlik",     "hint_en": "Consilium, Autronica, Salwico — loop cards, detectors" },
-        { "slug": "alarm-monitoring",      "name_en": "Alarm & Monitoring (AMS/IAS)", "name_tr": "Alarm & Monitoring (AMS/IAS)",  "hint_en": "Praxis, Kongsberg, Mega-Guard, BNWAS modules" },
-        { "slug": "automation-plc",        "name_en": "PLC & Automation",             "name_tr": "PLC & Otomasyon",                "hint_en": "Siemens S7, Allen-Bradley, Omron — I/O for skids" },
-        { "slug": "bwts-skids",            "name_en": "BWTS & Treatment Skids",       "name_tr": "BWTS & Arıtım Skidleri",         "hint_en": "Optimarin, Alfa Laval, Wartsila — UV lamps, sensors" },
-        { "slug": "marine-sensors",        "name_en": "Marine Sensors & Transmitters","name_tr": "Denizcilik Sensör & Transmitter","hint_en": "Pressure, level, temperature, vibration for ship service" },
-        { "slug": "navigation-lights",     "name_en": "Navigation Lights",            "name_tr": "Seyir Fenerleri",                "hint_en": "Aqua Signal, Den Haan — masthead, port/stbd, anchor LED" },
-        { "slug": "msb-components",        "name_en": "MSB / ESB Components",         "name_tr": "MSB / ESB Bileşenleri",          "hint_en": "AVR, shaft gen breakers, sync panels, marine ACBs" },
-        { "slug": "marine-lsa",            "name_en": "LSA Electrical (SOLAS)",       "name_tr": "LSA Elektrik (SOLAS)",           "hint_en": "EPIRB, lifebuoy lights, SART, GMDSS reserve batteries" }
+        {
+          "slug": "radar-navigation",
+          "name_en": "Radar & Bridge Navigation",
+          "name_tr": "Radar & Köprü Üstü Seyir",
+          "hint_en": "Furuno, JRC, Sperry — magnetrons, antennas, ECDIS, gyro"
+        },
+        {
+          "slug": "gmdss-communication",
+          "name_en": "GMDSS & Communication",
+          "name_tr": "GMDSS & Haberleşme",
+          "hint_en": "Sailor, JRC, Jotron — INMARSAT, MF/HF, EPIRB, SART"
+        },
+        {
+          "slug": "fire-safety-detection",
+          "name_en": "Fire Detection & Safety",
+          "name_tr": "Yangın Algılama & Güvenlik",
+          "hint_en": "Fire safety equipment — detectors and accessories"
+        },
+        {
+          "slug": "alarm-monitoring",
+          "name_en": "Alarm & Monitoring (AMS/IAS)",
+          "name_tr": "Alarm & Monitoring (AMS/IAS)",
+          "hint_en": "Praxis, Kongsberg, Mega-Guard, BNWAS modules"
+        },
+        {
+          "slug": "automation-plc",
+          "name_en": "PLC & Automation",
+          "name_tr": "PLC & Otomasyon",
+          "hint_en": "Siemens S7, Allen-Bradley, Omron — I/O for skids"
+        },
+        {
+          "slug": "bwts-skids",
+          "name_en": "BWTS & Treatment Skids",
+          "name_tr": "BWTS & Arıtım Skidleri",
+          "hint_en": "Optimarin, Alfa Laval, Wartsila — UV lamps, sensors"
+        },
+        {
+          "slug": "marine-sensors",
+          "name_en": "Marine Sensors & Transmitters",
+          "name_tr": "Denizcilik Sensör & Transmitter",
+          "hint_en": "Pressure, level, temperature, vibration for ship service"
+        },
+        {
+          "slug": "navigation-lights",
+          "name_en": "Navigation Lights",
+          "name_tr": "Seyir Fenerleri",
+          "hint_en": "Aqua Signal, Den Haan — masthead, port/stbd, anchor LED"
+        },
+        {
+          "slug": "msb-components",
+          "name_en": "MSB / ESB Components",
+          "name_tr": "MSB / ESB Bileşenleri",
+          "hint_en": "AVR, shaft gen breakers, sync panels, marine ACBs"
+        },
+        {
+          "slug": "marine-lsa",
+          "name_en": "LSA Electrical (SOLAS)",
+          "name_tr": "LSA Elektrik (SOLAS)",
+          "hint_en": "EPIRB, lifebuoy lights, SART, GMDSS reserve batteries"
+        }
       ]
     },
     {
@@ -62,13 +112,48 @@
       "summary_tr": "Gemide kullanılan ancak yalnızca denizciliğe özel olmayan endüstriyel elektrik bileşenleri.",
       "icon": "bolt",
       "subcategories": [
-        { "slug": "breakers-contactors", "name_en": "Breakers & Contactors", "name_tr": "Şalter & Kontaktör",      "hint_en": "ABB, Schneider, Siemens, Mitsubishi — MCCB, ACB, AF, TeSys" },
-        { "slug": "motors-drives",       "name_en": "Motors & Drives (VFD)", "name_tr": "Motor & Sürücüler (VFD)", "hint_en": "ABB M3BP, Vacon, Danfoss FC — marine duty motors and VFDs" },
-        { "slug": "cables-glands",       "name_en": "Cables & Glands",       "name_tr": "Kablo & Rakor",           "hint_en": "Lapp Olflex Marine FHF, Hawke ATEX glands" },
-        { "slug": "control-panels",      "name_en": "Control & HMI Panels",  "name_tr": "Kontrol & HMI Panelleri", "hint_en": "Beijer, Weintek, Pro-face — operator interfaces" },
-        { "slug": "batteries-ups",       "name_en": "Batteries & UPS",       "name_tr": "Akü & UPS",               "hint_en": "NorthStar AGM, Effekta online UPS, charger modules" },
-        { "slug": "test-instruments",    "name_en": "Test Instruments",      "name_tr": "Test Cihazları",          "hint_en": "Megger, Fluke, FLIR — IR, multimeter, thermography" },
-        { "slug": "electrical-spares",   "name_en": "Electrical Spares",     "name_tr": "Elektrik Yedekleri",      "hint_en": "Phoenix Contact, Weidmuller — terminals, jumpers" }
+        {
+          "slug": "breakers-contactors",
+          "name_en": "Breakers & Contactors",
+          "name_tr": "Şalter & Kontaktör",
+          "hint_en": "ABB, Schneider, Siemens, Mitsubishi — MCCB, ACB, AF, TeSys"
+        },
+        {
+          "slug": "motors-drives",
+          "name_en": "Motors & Drives (VFD)",
+          "name_tr": "Motor & Sürücüler (VFD)",
+          "hint_en": "ABB M3BP, Vacon, Danfoss FC — marine duty motors and VFDs"
+        },
+        {
+          "slug": "cables-glands",
+          "name_en": "Cables & Glands",
+          "name_tr": "Kablo & Rakor",
+          "hint_en": "Lapp Olflex Marine FHF, Hawke ATEX glands"
+        },
+        {
+          "slug": "control-panels",
+          "name_en": "Control & HMI Panels",
+          "name_tr": "Kontrol & HMI Panelleri",
+          "hint_en": "Beijer, Weintek, Pro-face — operator interfaces"
+        },
+        {
+          "slug": "batteries-ups",
+          "name_en": "Batteries & UPS",
+          "name_tr": "Akü & UPS",
+          "hint_en": "NorthStar AGM, Effekta online UPS, charger modules"
+        },
+        {
+          "slug": "test-instruments",
+          "name_en": "Test Instruments",
+          "name_tr": "Test Cihazları",
+          "hint_en": "Megger, Fluke, FLIR — IR, multimeter, thermography"
+        },
+        {
+          "slug": "electrical-spares",
+          "name_en": "Electrical Spares",
+          "name_tr": "Elektrik Yedekleri",
+          "hint_en": "Phoenix Contact, Weidmuller — terminals, jumpers"
+        }
       ]
     },
     {
@@ -80,10 +165,30 @@
       "summary_tr": "Mekanik denizcilik parçaları — vana, rakor, fan, conta, makine dairesi ve güverte sarf malzemeleri.",
       "icon": "wrench",
       "subcategories": [
-        { "slug": "valves-solenoid",     "name_en": "Valves & Solenoids",      "name_tr": "Vana & Solenoid",     "hint_en": "ASCO, Burkert — pneumatic, ATEX, fluid control" },
-        { "slug": "fans-ventilation",    "name_en": "Fans & Ventilation",      "name_tr": "Fan & Havalandırma",  "hint_en": "ebm-papst, Witt Sun — axial, EC, cabinet cooling" },
-        { "slug": "engine-room-consumables", "name_en": "Engine Room Consumables", "name_tr": "Makine Dairesi Sarf", "hint_en": "Level switches, sealing kits, gaskets" },
-        { "slug": "deck-mechanical",     "name_en": "Deck Mechanical Fittings","name_tr": "Güverte Mekanik Rakor","hint_en": "Mooring fittings, hatch latches, deck plate hardware" }
+        {
+          "slug": "valves-solenoid",
+          "name_en": "Valves & Solenoids",
+          "name_tr": "Vana & Solenoid",
+          "hint_en": "ASCO, Burkert — pneumatic, ATEX, fluid control"
+        },
+        {
+          "slug": "fans-ventilation",
+          "name_en": "Fans & Ventilation",
+          "name_tr": "Fan & Havalandırma",
+          "hint_en": "ebm-papst, Witt Sun — axial, EC, cabinet cooling"
+        },
+        {
+          "slug": "engine-room-consumables",
+          "name_en": "Engine Room Consumables",
+          "name_tr": "Makine Dairesi Sarf",
+          "hint_en": "Level switches, sealing kits, gaskets"
+        },
+        {
+          "slug": "deck-mechanical",
+          "name_en": "Deck Mechanical Fittings",
+          "name_tr": "Güverte Mekanik Rakor",
+          "hint_en": "Mooring fittings, hatch latches, deck plate hardware"
+        }
       ]
     }
   ],
@@ -127,7 +232,12 @@
       "equivalents": [],
       "deliveryEstimate": "Quote on request",
       "imageHint": "Product photo on white background.",
-      "tags": ["example", "template", "navigation", "led"],
+      "tags": [
+        "example",
+        "template",
+        "navigation",
+        "led"
+      ],
       "disclaimer": "Example/template entry — replace with a real product before launch."
     },
     {
@@ -139,7 +249,10 @@
       "name_tr": "Furuno MG5436 Radar Magnetronu",
       "brand": "Furuno",
       "partNumber": "MG5436",
-      "alternativePartNumbers": ["MG-5436", "FAR-2xx7-MAG"],
+      "alternativePartNumbers": [
+        "MG-5436",
+        "FAR-2xx7-MAG"
+      ],
       "category": "radar-navigation",
       "category_slug": "marine-electric",
       "subcategory_slug": "radar-navigation",
@@ -148,9 +261,26 @@
       "description_tr": "Furuno FAR-2xx7 ve FR-21x5 radar serisi için 25kW S-band magnetron — bulker köprü üstünde en sık değişen sarf parçası.",
       "longDescription": "The Furuno MG5436 magnetron is the standard 25 kW S-band tube used on FAR-2xx7 and FR-21x5 series radars. Magnetrons are wear items with a typical service life of 4,000-6,000 hours under normal duty. PSC and class surveyors increasingly check radar performance during navigation audits; degraded magnetrons show as weak target returns and missed plot acquisition.\n\nReplacement requires antenna unit isolation, high-voltage discharge of the modulator section, and post-installation performance monitor calibration (FAR-2xx7 menu 7.2). Always carry one as ship's spare for SOLAS Ch.V Reg.19 compliance.",
       "image": "/assets/supply/furuno-magnetron.jpg",
-      "specs": { "voltage": "Filament 6.3V AC", "current": "2.5 A", "power": "25 kW peak RF", "frequency": "S-band", "ip": "n/a (enclosed)", "tempRange": "-25 to +70 degC", "weight": "1.8 kg" },
-      "applications": ["FAR-2xx7 ARPA radar", "FR-21x5 series radar", "Bridge navigation primary radar", "ECDIS overlay radar feed"],
-      "compatibleSystems": ["Furuno FAR-2xx7 transceivers", "FR-21x5 transceiver chassis", "Performance monitor PM-30/PM-31"],
+      "specs": {
+        "voltage": "Filament 6.3V AC",
+        "current": "2.5 A",
+        "power": "25 kW peak RF",
+        "frequency": "S-band",
+        "ip": "n/a (enclosed)",
+        "tempRange": "-25 to +70 degC",
+        "weight": "1.8 kg"
+      },
+      "applications": [
+        "FAR-2xx7 ARPA radar",
+        "FR-21x5 series radar",
+        "Bridge navigation primary radar",
+        "ECDIS overlay radar feed"
+      ],
+      "compatibleSystems": [
+        "Furuno FAR-2xx7 transceivers",
+        "FR-21x5 transceiver chassis",
+        "Performance monitor PM-30/PM-31"
+      ],
       "availability": "in-stock",
       "in_stock": true,
       "source": "amazon",
@@ -158,7 +288,13 @@
       "equivalents": [],
       "deliveryEstimate": "24-72h to most ports via authorized OEM channel",
       "imageHint": "Glass-bodied vacuum magnetron with copper heatsink fins, studio shot.",
-      "tags": ["radar", "furuno", "magnetron", "s-band", "bridge"],
+      "tags": [
+        "radar",
+        "furuno",
+        "magnetron",
+        "s-band",
+        "bridge"
+      ],
       "disclaimer": "Final compatibility must be confirmed by maker/model/nameplate and vessel technical team."
     },
     {
@@ -170,7 +306,9 @@
       "name_tr": "Furuno MG5223F X-band Magnetron",
       "brand": "Furuno",
       "partNumber": "MG5223F",
-      "alternativePartNumbers": ["MG-5223F"],
+      "alternativePartNumbers": [
+        "MG-5223F"
+      ],
       "category": "radar-navigation",
       "category_slug": "marine-electric",
       "subcategory_slug": "radar-navigation",
@@ -179,9 +317,24 @@
       "description_tr": "Furuno FAR-2xx7 X-band varyantı için X-band 25kW magnetron — standart bulker ARPA yedeği.",
       "longDescription": "X-band counterpart to the MG5436, used on the FAR-2xx7 X-band ARPA radar. Typical pairing on bulkers and tankers is one X-band + one S-band radar with shared display console. Carry both magnetron types as ship's spare.",
       "image": "/assets/supply/furuno-xband-magnetron.jpg",
-      "specs": { "voltage": "Filament 6.3V AC", "current": "2.5 A", "power": "25 kW peak RF", "frequency": "X-band 9.4 GHz", "ip": "n/a", "tempRange": "-25 to +70 degC", "weight": "1.6 kg" },
-      "applications": ["FAR-2xx7 X-band radar", "Bridge ARPA radar", "Pilot vessel radar"],
-      "compatibleSystems": ["Furuno X-band transceivers", "FAR-2xx7 X-band chassis"],
+      "specs": {
+        "voltage": "Filament 6.3V AC",
+        "current": "2.5 A",
+        "power": "25 kW peak RF",
+        "frequency": "X-band 9.4 GHz",
+        "ip": "n/a",
+        "tempRange": "-25 to +70 degC",
+        "weight": "1.6 kg"
+      },
+      "applications": [
+        "FAR-2xx7 X-band radar",
+        "Bridge ARPA radar",
+        "Pilot vessel radar"
+      ],
+      "compatibleSystems": [
+        "Furuno X-band transceivers",
+        "FAR-2xx7 X-band chassis"
+      ],
       "availability": "in-stock",
       "in_stock": true,
       "source": "amazon",
@@ -189,7 +342,13 @@
       "equivalents": [],
       "deliveryEstimate": "24-72h via OEM channel",
       "imageHint": "X-band magnetron with copper heatsink.",
-      "tags": ["radar", "furuno", "magnetron", "x-band", "arpa"],
+      "tags": [
+        "radar",
+        "furuno",
+        "magnetron",
+        "x-band",
+        "arpa"
+      ],
       "disclaimer": "Confirm radar transceiver part number from vessel nameplate."
     },
     {
@@ -201,7 +360,9 @@
       "name_tr": "JRC JMA-9132 ECDIS İşlemci Kartı",
       "brand": "JRC",
       "partNumber": "JMA-9132-CPB",
-      "alternativePartNumbers": ["JMA9132-CPU"],
+      "alternativePartNumbers": [
+        "JMA9132-CPU"
+      ],
       "category": "radar-navigation",
       "category_slug": "marine-electric",
       "subcategory_slug": "radar-navigation",
@@ -210,9 +371,23 @@
       "description_tr": "JRC JMA-9132 ECDIS için yedek işlemci kartı — chart engine ve AIS/ARPA entegrasyonu.",
       "longDescription": "The JMA-9132 ECDIS uses a swappable processor board for the chart engine. Failure modes: black-screen on boot, unresponsive panel, chart not loading. Always update ENC permits after board swap.",
       "image": "/assets/supply/jrc-ecdis-board.jpg",
-      "specs": { "voltage": "24V DC backplane", "current": "1.8 A", "power": "43 W", "frequency": "n/a", "ip": "IP20 (rack)", "tempRange": "0 to +50 degC", "weight": "0.8 kg" },
-      "applications": ["JMA-9132 ECDIS", "Bridge integrated nav console"],
-      "compatibleSystems": ["JRC JMA-9100 series", "ENC chart license server"],
+      "specs": {
+        "voltage": "24V DC backplane",
+        "current": "1.8 A",
+        "power": "43 W",
+        "frequency": "n/a",
+        "ip": "IP20 (rack)",
+        "tempRange": "0 to +50 degC",
+        "weight": "0.8 kg"
+      },
+      "applications": [
+        "JMA-9132 ECDIS",
+        "Bridge integrated nav console"
+      ],
+      "compatibleSystems": [
+        "JRC JMA-9100 series",
+        "ENC chart license server"
+      ],
       "availability": "available-supplier",
       "in_stock": false,
       "source": "ebay",
@@ -220,7 +395,12 @@
       "equivalents": [],
       "deliveryEstimate": "2-3 weeks ex-JP OEM",
       "imageHint": "Green PCB with EPROM and ribbon connector.",
-      "tags": ["ecdis", "jrc", "bridge-electronics", "processor-board"],
+      "tags": [
+        "ecdis",
+        "jrc",
+        "bridge-electronics",
+        "processor-board"
+      ],
       "disclaimer": "Confirm board revision (-A/-B/-C) before order."
     },
     {
@@ -232,7 +412,9 @@
       "name_tr": "Sperry Marine Mk39 Cayro Pusula Kartı",
       "brand": "Sperry Marine",
       "partNumber": "MK39-MOD-D",
-      "alternativePartNumbers": ["MK39-CTRL"],
+      "alternativePartNumbers": [
+        "MK39-CTRL"
+      ],
       "category": "radar-navigation",
       "category_slug": "marine-electric",
       "subcategory_slug": "radar-navigation",
@@ -241,9 +423,23 @@
       "description_tr": "Sperry Mk39 cayro pusula için kontrol kartı — bulker köprü üstünde birincil yön kaynağı.",
       "longDescription": "Sperry Mk39 is the de facto gyro compass for merchant fleets. The control card handles heading output, follow-up, and step/sin-cos repeater signals. Replacement card must be re-aligned with gyro sphere before sea use.",
       "image": "/assets/supply/sperry-mk39.jpg",
-      "specs": { "voltage": "24V DC + 115V AC servo", "current": "2 A", "power": "48 W", "frequency": "n/a", "ip": "IP20", "tempRange": "0 to +55 degC", "weight": "1.2 kg" },
-      "applications": ["Mk39 gyro compass console", "Bridge heading distribution"],
-      "compatibleSystems": ["Mk39 gyro sphere", "Repeater follow-up units"],
+      "specs": {
+        "voltage": "24V DC + 115V AC servo",
+        "current": "2 A",
+        "power": "48 W",
+        "frequency": "n/a",
+        "ip": "IP20",
+        "tempRange": "0 to +55 degC",
+        "weight": "1.2 kg"
+      },
+      "applications": [
+        "Mk39 gyro compass console",
+        "Bridge heading distribution"
+      ],
+      "compatibleSystems": [
+        "Mk39 gyro sphere",
+        "Repeater follow-up units"
+      ],
       "availability": "rfq-required",
       "in_stock": false,
       "source": "manual",
@@ -251,7 +447,13 @@
       "equivalents": [],
       "deliveryEstimate": "3-4 weeks; OEM-restricted channel",
       "imageHint": "Brown bakelite chassis card with rotary trim pots.",
-      "tags": ["gyro", "sperry", "mk39", "heading", "bridge"],
+      "tags": [
+        "gyro",
+        "sperry",
+        "mk39",
+        "heading",
+        "bridge"
+      ],
       "disclaimer": "OEM serial verification required; class survey alignment needed after replacement."
     },
     {
@@ -263,7 +465,10 @@
       "name_tr": "Sailor FleetBroadband 500 Güverte Altı Ünitesi",
       "brand": "Sailor / Cobham",
       "partNumber": "SAILOR-FB500-BDU",
-      "alternativePartNumbers": ["403036A-00500", "FB500-V2"],
+      "alternativePartNumbers": [
+        "403036A-00500",
+        "FB500-V2"
+      ],
       "category": "gmdss-communication",
       "category_slug": "marine-electric",
       "subcategory_slug": "gmdss-communication",
@@ -272,9 +477,25 @@
       "description_tr": "INMARSAT FleetBroadband 500 güverte altı modemi — Ka/L-band üzerinden ses + 432 kbps IP veri.",
       "longDescription": "Sailor FB500 is the workhorse INMARSAT FleetBroadband terminal on bulker fleets. Below-deck unit handles SIM, ISDN, Ethernet ports, and PBX integration. Replacement requires SIM swap and recommissioning per IMSO.",
       "image": "/assets/supply/sailor-fb500.jpg",
-      "specs": { "voltage": "24V DC", "current": "1.5 A", "power": "36 W", "frequency": "L-band 1.5/1.6 GHz", "ip": "IP21", "tempRange": "-15 to +55 degC", "weight": "3.5 kg" },
-      "applications": ["GMDSS A3 sea area comms", "Ship-shore voice and data", "Remote ETO consult link"],
-      "compatibleSystems": ["Sailor FB500 above-deck antenna", "Vessel PBX (Sailor 6004)", "Crew welfare router"],
+      "specs": {
+        "voltage": "24V DC",
+        "current": "1.5 A",
+        "power": "36 W",
+        "frequency": "L-band 1.5/1.6 GHz",
+        "ip": "IP21",
+        "tempRange": "-15 to +55 degC",
+        "weight": "3.5 kg"
+      },
+      "applications": [
+        "GMDSS A3 sea area comms",
+        "Ship-shore voice and data",
+        "Remote ETO consult link"
+      ],
+      "compatibleSystems": [
+        "Sailor FB500 above-deck antenna",
+        "Vessel PBX (Sailor 6004)",
+        "Crew welfare router"
+      ],
       "availability": "available-supplier",
       "in_stock": false,
       "source": "amazon",
@@ -282,7 +503,13 @@
       "equivalents": [],
       "deliveryEstimate": "1-2 weeks; SIM activation 24-48h",
       "imageHint": "Grey 1U chassis with Cobham branding and front status LEDs.",
-      "tags": ["inmarsat", "sailor", "fleetbroadband", "gmdss", "satcom"],
+      "tags": [
+        "inmarsat",
+        "sailor",
+        "fleetbroadband",
+        "gmdss",
+        "satcom"
+      ],
       "disclaimer": "SIM/MSN re-provisioning required by airtime provider."
     },
     {
@@ -294,7 +521,9 @@
       "name_tr": "Sailor 6310 MF/HF DSC Class A Transciver",
       "brand": "Sailor / Cobham",
       "partNumber": "SAILOR-6310",
-      "alternativePartNumbers": ["6310-MFHF"],
+      "alternativePartNumbers": [
+        "6310-MFHF"
+      ],
       "category": "gmdss-communication",
       "category_slug": "marine-electric",
       "subcategory_slug": "gmdss-communication",
@@ -303,9 +532,25 @@
       "description_tr": "150W GMDSS MF/HF transciver, DSC class A — SOLAS deniz alanı A2/A3 için zorunlu.",
       "longDescription": "Sailor 6310 is the dominant MF/HF GMDSS transceiver onboard merchant vessels. Includes DSC controller, watch receiver, and printer port. Replacement triggers radio survey re-issue.",
       "image": "/assets/supply/sailor-6310.jpg",
-      "specs": { "voltage": "24V DC", "current": "35 A on transmit", "power": "150 W transmit", "frequency": "1.6-30 MHz", "ip": "IP21 console", "tempRange": "-15 to +55 degC", "weight": "12 kg" },
-      "applications": ["GMDSS console MF/HF radio", "SOLAS A2/A3 distress comms", "Radio room or bridge console"],
-      "compatibleSystems": ["Sailor 6082 control unit", "Sailor antenna tuner 6082B", "GMDSS printer"],
+      "specs": {
+        "voltage": "24V DC",
+        "current": "35 A on transmit",
+        "power": "150 W transmit",
+        "frequency": "1.6-30 MHz",
+        "ip": "IP21 console",
+        "tempRange": "-15 to +55 degC",
+        "weight": "12 kg"
+      },
+      "applications": [
+        "GMDSS console MF/HF radio",
+        "SOLAS A2/A3 distress comms",
+        "Radio room or bridge console"
+      ],
+      "compatibleSystems": [
+        "Sailor 6082 control unit",
+        "Sailor antenna tuner 6082B",
+        "GMDSS printer"
+      ],
       "availability": "rfq-required",
       "in_stock": false,
       "source": "manual",
@@ -313,7 +558,13 @@
       "equivalents": [],
       "deliveryEstimate": "3-5 weeks ex-DK; radio survey required",
       "imageHint": "Grey-black GMDSS transceiver chassis with handset cradle and indicator panel.",
-      "tags": ["gmdss", "sailor", "mf-hf", "dsc", "radio"],
+      "tags": [
+        "gmdss",
+        "sailor",
+        "mf-hf",
+        "dsc",
+        "radio"
+      ],
       "disclaimer": "Radio survey by flag-approved surveyor required after replacement."
     },
     {
@@ -325,7 +576,9 @@
       "name_tr": "Jotron Tron 60S Cat.1 EPIRB",
       "brand": "Jotron",
       "partNumber": "Tron 60S",
-      "alternativePartNumbers": ["TRON-60S"],
+      "alternativePartNumbers": [
+        "TRON-60S"
+      ],
       "category": "marine-lsa",
       "category_slug": "marine-electric",
       "subcategory_slug": "marine-lsa",
@@ -334,9 +587,23 @@
       "description_tr": "Cospas-Sarsat 406 MHz Kategori 1 yüzerli EPIRB, GPS'li — birincil GMDSS imdat beacon.",
       "longDescription": "Required SOLAS Ch.IV equipment. HRU expires every 2 years, battery every 5-6 years. MMSI re-programming through authorized service required after replacement.",
       "image": "/assets/supply/jotron-epirb.jpg",
-      "specs": { "voltage": "Internal Li battery", "current": "n/a", "power": "5 W transmit", "frequency": "406.040 MHz + 121.5 MHz", "ip": "IP67", "tempRange": "-20 to +55 degC", "weight": "1.65 kg" },
-      "applications": ["Primary SOLAS GMDSS EPIRB", "Bridge wing / monkey island mount"],
-      "compatibleSystems": ["Cospas-Sarsat satellite", "Jotron HRU bracket"],
+      "specs": {
+        "voltage": "Internal Li battery",
+        "current": "n/a",
+        "power": "5 W transmit",
+        "frequency": "406.040 MHz + 121.5 MHz",
+        "ip": "IP67",
+        "tempRange": "-20 to +55 degC",
+        "weight": "1.65 kg"
+      },
+      "applications": [
+        "Primary SOLAS GMDSS EPIRB",
+        "Bridge wing / monkey island mount"
+      ],
+      "compatibleSystems": [
+        "Cospas-Sarsat satellite",
+        "Jotron HRU bracket"
+      ],
       "availability": "rfq-required",
       "in_stock": false,
       "source": "amazon",
@@ -344,7 +611,13 @@
       "equivalents": [],
       "deliveryEstimate": "2-3 weeks with MMSI programming",
       "imageHint": "Yellow EPIRB beacon in red bracket with HRU.",
-      "tags": ["epirb", "jotron", "gmdss", "solas", "cospas-sarsat"],
+      "tags": [
+        "epirb",
+        "jotron",
+        "gmdss",
+        "solas",
+        "cospas-sarsat"
+      ],
       "disclaimer": "Country-coded MMSI re-programming required."
     },
     {
@@ -356,7 +629,9 @@
       "name_tr": "Daniamant L160 LED Cankurtaran Simidi Otomatik Lambası",
       "brand": "Daniamant",
       "partNumber": "L160-LED",
-      "alternativePartNumbers": ["Daniamant-L160"],
+      "alternativePartNumbers": [
+        "Daniamant-L160"
+      ],
       "category": "marine-lsa",
       "category_slug": "marine-electric",
       "subcategory_slug": "marine-lsa",
@@ -365,9 +640,23 @@
       "description_tr": "SOLAS LSA uyumlu otomatik yanan LED cankurtaran lambası, su ile aktive, 2+ saat çalışma.",
       "longDescription": "Each MOB lifebuoy on bridge wings and main deck needs a fitted L160. Class surveyors check date stamp at each annual survey.",
       "image": "/assets/supply/daniamant-l160.jpg",
-      "specs": { "voltage": "Internal battery", "current": "n/a", "power": "n/a", "frequency": "n/a", "ip": "IP68", "tempRange": "-30 to +65 degC", "weight": "0.39 kg" },
-      "applications": ["Bridge wing lifebuoy MOB light", "Main deck lifebuoy stations"],
-      "compatibleSystems": ["SOLAS 30-inch lifebuoy", "Lifebuoy bracket"],
+      "specs": {
+        "voltage": "Internal battery",
+        "current": "n/a",
+        "power": "n/a",
+        "frequency": "n/a",
+        "ip": "IP68",
+        "tempRange": "-30 to +65 degC",
+        "weight": "0.39 kg"
+      },
+      "applications": [
+        "Bridge wing lifebuoy MOB light",
+        "Main deck lifebuoy stations"
+      ],
+      "compatibleSystems": [
+        "SOLAS 30-inch lifebuoy",
+        "Lifebuoy bracket"
+      ],
       "availability": "in-stock",
       "in_stock": true,
       "source": "amazon",
@@ -375,7 +664,13 @@
       "equivalents": [],
       "deliveryEstimate": "24-72h ex stock",
       "imageHint": "Bright orange cylindrical lifebuoy light with clear LED dome.",
-      "tags": ["lsa", "daniamant", "lifebuoy", "solas", "mob"],
+      "tags": [
+        "lsa",
+        "daniamant",
+        "lifebuoy",
+        "solas",
+        "mob"
+      ],
       "disclaimer": "Verify battery expiry date stamp."
     },
     {
@@ -387,7 +682,9 @@
       "name_tr": "Optimarin OBS BWTS UV Lamba Modülü",
       "brand": "Optimarin",
       "partNumber": "OBS-UV-35-LAMP",
-      "alternativePartNumbers": ["OPT-UV-LAMP-35K"],
+      "alternativePartNumbers": [
+        "OPT-UV-LAMP-35K"
+      ],
       "category": "bwts-skids",
       "category_slug": "marine-electric",
       "subcategory_slug": "bwts-skids",
@@ -396,9 +693,21 @@
       "description_tr": "Optimarin Ballast Sistemi (OBS) için yedek UV lamba — 35 kW reaktör, sertifikalı BWMS yedeği.",
       "longDescription": "UV lamps inside Optimarin BWTS reactors have a finite life (~5,000 hours). Lamp failure trips the BWMS and prevents ballast operations. Always carry one full set as ship's spare per IMO BWM Convention.",
       "image": "/assets/supply/optimarin-uv.jpg",
-      "specs": { "voltage": "240V AC", "current": "150 A drive", "power": "35 kW", "frequency": "50/60Hz", "ip": "Sealed quartz sleeve", "tempRange": "0 to +60 degC water", "weight": "5.5 kg" },
-      "applications": ["Optimarin BWTS reactor lamp replacement"],
-      "compatibleSystems": ["Optimarin OBS-180/300/500/750 reactors"],
+      "specs": {
+        "voltage": "240V AC",
+        "current": "150 A drive",
+        "power": "35 kW",
+        "frequency": "50/60Hz",
+        "ip": "Sealed quartz sleeve",
+        "tempRange": "0 to +60 degC water",
+        "weight": "5.5 kg"
+      },
+      "applications": [
+        "Optimarin BWTS reactor lamp replacement"
+      ],
+      "compatibleSystems": [
+        "Optimarin OBS-180/300/500/750 reactors"
+      ],
       "availability": "rfq-required",
       "in_stock": false,
       "source": "manual",
@@ -406,7 +715,13 @@
       "equivalents": [],
       "deliveryEstimate": "2-4 weeks; OEM-restricted spare",
       "imageHint": "Long quartz-encased UV tube with end fittings.",
-      "tags": ["bwts", "optimarin", "uv-lamp", "ballast", "imo"],
+      "tags": [
+        "bwts",
+        "optimarin",
+        "uv-lamp",
+        "ballast",
+        "imo"
+      ],
       "disclaimer": "Lamp serial logging required for class BWMS compliance."
     },
     {
@@ -418,7 +733,9 @@
       "name_tr": "Alfa Laval PureBallast UV Yoğunluk Sensörü",
       "brand": "Alfa Laval",
       "partNumber": "PB-UVSEN-V3",
-      "alternativePartNumbers": ["PureBallast-UV-Sensor"],
+      "alternativePartNumbers": [
+        "PureBallast-UV-Sensor"
+      ],
       "category": "bwts-skids",
       "category_slug": "marine-electric",
       "subcategory_slug": "bwts-skids",
@@ -427,9 +744,22 @@
       "description_tr": "Alfa Laval PureBallast 3 için UV yoğunluk sensörü — BWM Convention'a göre UV dozunu doğrular.",
       "longDescription": "Critical sensor for BWMS dose verification. Failure causes the system to detect under-dosing and prevents ballast discharge. Stock at least one as ship's spare.",
       "image": "/assets/supply/alfa-pureballast.jpg",
-      "specs": { "voltage": "24V DC", "current": "0.1 A", "power": "2.4 W", "frequency": "n/a", "ip": "IP68", "tempRange": "0 to +60 degC", "weight": "0.6 kg" },
-      "applications": ["PureBallast 3 reactor", "BWMS dose verification"],
-      "compatibleSystems": ["Alfa Laval PureBallast 3.1/3.2"],
+      "specs": {
+        "voltage": "24V DC",
+        "current": "0.1 A",
+        "power": "2.4 W",
+        "frequency": "n/a",
+        "ip": "IP68",
+        "tempRange": "0 to +60 degC",
+        "weight": "0.6 kg"
+      },
+      "applications": [
+        "PureBallast 3 reactor",
+        "BWMS dose verification"
+      ],
+      "compatibleSystems": [
+        "Alfa Laval PureBallast 3.1/3.2"
+      ],
       "availability": "available-supplier",
       "in_stock": false,
       "source": "ebay",
@@ -437,39 +767,13 @@
       "equivalents": [],
       "deliveryEstimate": "2-3 weeks ex-EU OEM",
       "imageHint": "Stainless cylindrical sensor with optical window and threaded mount.",
-      "tags": ["bwts", "alfa-laval", "pureballast", "uv-sensor"],
+      "tags": [
+        "bwts",
+        "alfa-laval",
+        "pureballast",
+        "uv-sensor"
+      ],
       "disclaimer": "Calibration certificate required for class acceptance."
-    },
-    {
-      "id": "consilium-salwico-cs4000",
-      "slug": "consilium-salwico-cs4000-loop-card",
-      "sku": "CS4000-DLC",
-      "name": "Consilium Salwico CS4000 Detector Loop Card",
-      "name_en": "Consilium Salwico CS4000 Detector Loop Card",
-      "name_tr": "Consilium Salwico CS4000 Dedektör Loop Kartı",
-      "brand": "Consilium",
-      "partNumber": "CS4000-DLC-V2",
-      "alternativePartNumbers": ["CS4000-LOOP-CARD", "CS-DLC"],
-      "category": "fire-safety-detection",
-      "category_slug": "marine-electric",
-      "subcategory_slug": "fire-safety-detection",
-      "shortDescription": "Addressable detector loop card for Salwico CS4000 fire detection — supports 250 devices per loop.",
-      "description_en": "Addressable detector loop card for Salwico CS4000 fire detection — supports 250 devices per loop.",
-      "description_tr": "Salwico CS4000 yangın algılama için adreslenebilir dedektör loop kartı — loop başına 250 cihaz.",
-      "longDescription": "SOLAS Ch.II-2 compliant. Required spare per IMO MSC.1/Circ.1432. Hot-swappable.",
-      "image": "/assets/supply/consilium-salwico.jpg",
-      "specs": { "voltage": "24V DC backplane", "current": "300 mA", "power": "7 W", "frequency": "n/a", "ip": "IP20", "tempRange": "-5 to +50 degC", "weight": "0.55 kg" },
-      "applications": ["Engine room fire detection loop", "Accommodation deck loops", "Cargo hold smoke sampling"],
-      "compatibleSystems": ["Consilium Salwico CS4000 main panel", "Bridge / ECR repeater panels"],
-      "availability": "rfq-required",
-      "in_stock": false,
-      "source": "manual",
-      "source_url": "",
-      "equivalents": [],
-      "deliveryEstimate": "2-4 weeks OEM channel",
-      "imageHint": "Green PCB Eurocard with edge connector and status LEDs.",
-      "tags": ["fire-detection", "consilium", "salwico", "addressable", "loop-card"],
-      "disclaimer": "Confirm CS4000 firmware version compatibility."
     },
     {
       "id": "autronica-bs-100",
@@ -480,7 +784,10 @@
       "name_tr": "Autronica BS-100 Adreslenebilir Duman Dedektörü",
       "brand": "Autronica",
       "partNumber": "BS-100",
-      "alternativePartNumbers": ["AUT-BS100", "BSL-100"],
+      "alternativePartNumbers": [
+        "AUT-BS100",
+        "BSL-100"
+      ],
       "category": "fire-safety-detection",
       "category_slug": "marine-electric",
       "subcategory_slug": "fire-safety-detection",
@@ -489,9 +796,24 @@
       "description_tr": "Autronica AutroSafe için optik adreslenebilir duman dedektörü — makine dairesi ve yaşam mahalli.",
       "longDescription": "Standard addressable detector on Autronica AutroSafe panels. Field-replaceable; sensitivity calibrated at OEM service.",
       "image": "/assets/supply/autronica-bs100.jpg",
-      "specs": { "voltage": "Loop 24V DC", "current": "150 uA quiescent", "power": "n/a", "frequency": "n/a", "ip": "IP43", "tempRange": "-25 to +70 degC", "weight": "0.18 kg" },
-      "applications": ["Autronica AutroSafe loops", "Engine room smoke detection", "Accommodation deck"],
-      "compatibleSystems": ["AutroSafe BS-110 base", "AutroSafe panels"],
+      "specs": {
+        "voltage": "Loop 24V DC",
+        "current": "150 uA quiescent",
+        "power": "n/a",
+        "frequency": "n/a",
+        "ip": "IP43",
+        "tempRange": "-25 to +70 degC",
+        "weight": "0.18 kg"
+      },
+      "applications": [
+        "Autronica AutroSafe loops",
+        "Engine room smoke detection",
+        "Accommodation deck"
+      ],
+      "compatibleSystems": [
+        "AutroSafe BS-110 base",
+        "AutroSafe panels"
+      ],
       "availability": "in-stock",
       "in_stock": true,
       "source": "amazon",
@@ -499,7 +821,12 @@
       "equivalents": [],
       "deliveryEstimate": "24-72h ex-EU stock",
       "imageHint": "White-domed smoke detector with twist-lock base.",
-      "tags": ["smoke-detector", "autronica", "addressable", "fire-detection"],
+      "tags": [
+        "smoke-detector",
+        "autronica",
+        "addressable",
+        "fire-detection"
+      ],
       "disclaimer": "Address programming required at install."
     },
     {
@@ -511,7 +838,9 @@
       "name_tr": "Praxis Selma Mk2 Alarm Dağıtım Ünitesi",
       "brand": "Praxis Automation",
       "partNumber": "SELMA-MK2-ADU",
-      "alternativePartNumbers": ["SELMA-ADU-V2"],
+      "alternativePartNumbers": [
+        "SELMA-ADU-V2"
+      ],
       "category": "alarm-monitoring",
       "category_slug": "marine-electric",
       "subcategory_slug": "alarm-monitoring",
@@ -520,9 +849,23 @@
       "description_tr": "Praxis Mega-Guard ailesinden köprü üstü alarm dağıtım / BNWAS ünitesi.",
       "longDescription": "Bridges engine, cargo, and nav alarms to bridge BNWAS per IMO MSC.282(86). Internal redundancy and dual PSU.",
       "image": "/assets/supply/praxis-selma.jpg",
-      "specs": { "voltage": "24V DC dual feed", "current": "1.5 A", "power": "36 W", "frequency": "n/a", "ip": "IP20", "tempRange": "-15 to +55 degC", "weight": "1.8 kg" },
-      "applications": ["Bridge alarm summary panel", "BNWAS interface"],
-      "compatibleSystems": ["Praxis Mega-Guard AMS/IAS", "Bridge BNWAS panels"],
+      "specs": {
+        "voltage": "24V DC dual feed",
+        "current": "1.5 A",
+        "power": "36 W",
+        "frequency": "n/a",
+        "ip": "IP20",
+        "tempRange": "-15 to +55 degC",
+        "weight": "1.8 kg"
+      },
+      "applications": [
+        "Bridge alarm summary panel",
+        "BNWAS interface"
+      ],
+      "compatibleSystems": [
+        "Praxis Mega-Guard AMS/IAS",
+        "Bridge BNWAS panels"
+      ],
       "availability": "rfq-required",
       "in_stock": false,
       "source": "manual",
@@ -530,7 +873,13 @@
       "equivalents": [],
       "deliveryEstimate": "3-5 weeks ex-NL",
       "imageHint": "Slate-grey rack-mount unit with LEDs and labelled buttons.",
-      "tags": ["bnwas", "praxis", "alarm-monitoring", "bridge", "mega-guard"],
+      "tags": [
+        "bnwas",
+        "praxis",
+        "alarm-monitoring",
+        "bridge",
+        "mega-guard"
+      ],
       "disclaimer": "Vessel alarm logic file required from OEM."
     },
     {
@@ -542,7 +891,9 @@
       "name_tr": "Kongsberg K-Chief 600 I/O Kartı",
       "brand": "Kongsberg",
       "partNumber": "K-CHIEF-RIO-16DI",
-      "alternativePartNumbers": ["KCHIEF-DI16"],
+      "alternativePartNumbers": [
+        "KCHIEF-DI16"
+      ],
       "category": "alarm-monitoring",
       "category_slug": "marine-electric",
       "subcategory_slug": "alarm-monitoring",
@@ -551,9 +902,22 @@
       "description_tr": "Kongsberg K-Chief AMS/IAS rack için 16 kanal dijital giriş uzak I/O kartı.",
       "longDescription": "K-Chief 600 is widely installed on Norwegian and Korean-built vessels. RIO cards are hot-swappable; spare them by I/O type to match vessel rack.",
       "image": "/assets/supply/kongsberg-rio.jpg",
-      "specs": { "voltage": "24V DC", "current": "0.4 A", "power": "9 W", "frequency": "n/a", "ip": "IP20", "tempRange": "0 to +60 degC", "weight": "0.4 kg" },
-      "applications": ["K-Chief AMS rack expansion", "Engine and cargo alarm acquisition"],
-      "compatibleSystems": ["K-Chief 600 RIO chassis"],
+      "specs": {
+        "voltage": "24V DC",
+        "current": "0.4 A",
+        "power": "9 W",
+        "frequency": "n/a",
+        "ip": "IP20",
+        "tempRange": "0 to +60 degC",
+        "weight": "0.4 kg"
+      },
+      "applications": [
+        "K-Chief AMS rack expansion",
+        "Engine and cargo alarm acquisition"
+      ],
+      "compatibleSystems": [
+        "K-Chief 600 RIO chassis"
+      ],
       "availability": "available-supplier",
       "in_stock": false,
       "source": "manual",
@@ -561,7 +925,13 @@
       "equivalents": [],
       "deliveryEstimate": "3-4 weeks ex-NO OEM",
       "imageHint": "Grey-blue Kongsberg I/O module with screw terminals.",
-      "tags": ["ams", "kongsberg", "k-chief", "rio", "i-o-card"],
+      "tags": [
+        "ams",
+        "kongsberg",
+        "k-chief",
+        "rio",
+        "i-o-card"
+      ],
       "disclaimer": "OEM-channel only; configure with vessel topology file."
     },
     {
@@ -573,7 +943,9 @@
       "name_tr": "Siemens SIMATIC S7-1500 16 Kanal DI Modülü",
       "brand": "Siemens",
       "partNumber": "6ES7521-1BH00-0AB0",
-      "alternativePartNumbers": ["6ES7521-1BH10-0AB0"],
+      "alternativePartNumbers": [
+        "6ES7521-1BH10-0AB0"
+      ],
       "category": "automation-plc",
       "category_slug": "marine-electric",
       "subcategory_slug": "automation-plc",
@@ -582,9 +954,23 @@
       "description_tr": "SIMATIC S7-1500 PLC için 16 kanal 24V DC dijital giriş modülü — gemi IAS/AMS rack'lerinde kullanılır.",
       "longDescription": "Scans status signals from limit switches, level floats, pressure switches feeding the integrated automation system. Hot-swap supported. Front connector 6ES7592 series sold separately.",
       "image": "/assets/supply/siemens-s7-1500.jpg",
-      "specs": { "voltage": "24V DC", "current": "9 mA/input", "power": "1.6 W", "frequency": "n/a", "ip": "IP20", "tempRange": "0 to +60 degC", "weight": "0.27 kg" },
-      "applications": ["AMS digital signal acquisition", "Tank level switch monitoring"],
-      "compatibleSystems": ["SIMATIC S7-1500 CPU rack", "BWMS control panels"],
+      "specs": {
+        "voltage": "24V DC",
+        "current": "9 mA/input",
+        "power": "1.6 W",
+        "frequency": "n/a",
+        "ip": "IP20",
+        "tempRange": "0 to +60 degC",
+        "weight": "0.27 kg"
+      },
+      "applications": [
+        "AMS digital signal acquisition",
+        "Tank level switch monitoring"
+      ],
+      "compatibleSystems": [
+        "SIMATIC S7-1500 CPU rack",
+        "BWMS control panels"
+      ],
       "availability": "available-supplier",
       "in_stock": false,
       "source": "amazon",
@@ -592,7 +978,13 @@
       "equivalents": [],
       "deliveryEstimate": "3-7 days ex-EU",
       "imageHint": "Dark-grey Siemens I/O module on rack.",
-      "tags": ["plc", "siemens", "s7-1500", "digital-input", "automation"],
+      "tags": [
+        "plc",
+        "siemens",
+        "s7-1500",
+        "digital-input",
+        "automation"
+      ],
       "disclaimer": "Verify TIA Portal version compatibility (v15+)."
     },
     {
@@ -604,7 +996,9 @@
       "name_tr": "Allen-Bradley CompactLogix 5069-L306ER Kontrolcü",
       "brand": "Allen-Bradley",
       "partNumber": "5069-L306ER",
-      "alternativePartNumbers": ["5069L306ER"],
+      "alternativePartNumbers": [
+        "5069L306ER"
+      ],
       "category": "automation-plc",
       "category_slug": "marine-electric",
       "subcategory_slug": "automation-plc",
@@ -613,9 +1007,23 @@
       "description_tr": "CompactLogix 5380 kontrolcü, 3MB hafıza, çift Ethernet — BWMS, IGG ve HVAC skidlerde kullanılır.",
       "longDescription": "Studio 5000 v32+. SD card needed for app program; backup before swap. Common fault: Ethernet ring topology mismatch.",
       "image": "/assets/supply/ab-compactlogix.jpg",
-      "specs": { "voltage": "18-32V DC", "current": "0.55 A", "power": "13.2 W", "frequency": "n/a", "ip": "IP20", "tempRange": "0 to +60 degC", "weight": "0.4 kg" },
-      "applications": ["BWMS skid control", "Inert gas generator automation"],
-      "compatibleSystems": ["5069 Compact I/O", "FactoryTalk View HMI"],
+      "specs": {
+        "voltage": "18-32V DC",
+        "current": "0.55 A",
+        "power": "13.2 W",
+        "frequency": "n/a",
+        "ip": "IP20",
+        "tempRange": "0 to +60 degC",
+        "weight": "0.4 kg"
+      },
+      "applications": [
+        "BWMS skid control",
+        "Inert gas generator automation"
+      ],
+      "compatibleSystems": [
+        "5069 Compact I/O",
+        "FactoryTalk View HMI"
+      ],
       "availability": "available-supplier",
       "in_stock": false,
       "source": "amazon",
@@ -623,7 +1031,13 @@
       "equivalents": [],
       "deliveryEstimate": "2-3 weeks; expedited 5-7 days via US",
       "imageHint": "White and red Allen-Bradley controller block with dual RJ45.",
-      "tags": ["plc", "allen-bradley", "rockwell", "compactlogix", "bwms"],
+      "tags": [
+        "plc",
+        "allen-bradley",
+        "rockwell",
+        "compactlogix",
+        "bwms"
+      ],
       "disclaimer": "Confirm Studio 5000 project version."
     },
     {
@@ -635,7 +1049,9 @@
       "name_tr": "Endress+Hauser Cerabar PMC71 Basınç Transmitter",
       "brand": "Endress+Hauser",
       "partNumber": "PMC71-AAA1P2HAAAA",
-      "alternativePartNumbers": ["PMC71-AAA1P2HAA"],
+      "alternativePartNumbers": [
+        "PMC71-AAA1P2HAA"
+      ],
       "category": "marine-sensors",
       "category_slug": "marine-electric",
       "subcategory_slug": "marine-sensors",
@@ -644,9 +1060,24 @@
       "description_tr": "Seramik kapasitif basınç transmitter, 4-20mA HART — yakıt, yağ ve deniz suyu hizmeti.",
       "longDescription": "De facto choice for retrofit pressure points. SIL2 capable. Confirm wetted material (316L SS standard).",
       "image": "/assets/supply/eh-pmc71.jpg",
-      "specs": { "voltage": "10.5-45V DC loop", "current": "4-20 mA", "power": "n/a", "frequency": "n/a", "ip": "IP66/IP68", "tempRange": "-40 to +100 degC", "weight": "1.4 kg" },
-      "applications": ["Main engine fuel oil pressure", "Lube oil pressure", "Boiler feed water"],
-      "compatibleSystems": ["Vessel AMS/IAS", "Engine PLC fuel systems"],
+      "specs": {
+        "voltage": "10.5-45V DC loop",
+        "current": "4-20 mA",
+        "power": "n/a",
+        "frequency": "n/a",
+        "ip": "IP66/IP68",
+        "tempRange": "-40 to +100 degC",
+        "weight": "1.4 kg"
+      },
+      "applications": [
+        "Main engine fuel oil pressure",
+        "Lube oil pressure",
+        "Boiler feed water"
+      ],
+      "compatibleSystems": [
+        "Vessel AMS/IAS",
+        "Engine PLC fuel systems"
+      ],
       "availability": "available-supplier",
       "in_stock": false,
       "source": "amazon",
@@ -654,7 +1085,12 @@
       "equivalents": [],
       "deliveryEstimate": "1-3 weeks ex-EU",
       "imageHint": "Stainless transmitter with LCD and threaded process connection.",
-      "tags": ["pressure-transmitter", "endress-hauser", "cerabar", "hart"],
+      "tags": [
+        "pressure-transmitter",
+        "endress-hauser",
+        "cerabar",
+        "hart"
+      ],
       "disclaimer": "Configure to vessel nameplate spec."
     },
     {
@@ -666,7 +1102,9 @@
       "name_tr": "VEGAPULS C 21 Kompakt Radar Seviye Sensörü",
       "brand": "VEGA",
       "partNumber": "PSC21.XXAGCATKMAX",
-      "alternativePartNumbers": ["VEGAPULS-C21"],
+      "alternativePartNumbers": [
+        "VEGAPULS-C21"
+      ],
       "category": "marine-sensors",
       "category_slug": "marine-electric",
       "subcategory_slug": "marine-sensors",
@@ -675,9 +1113,24 @@
       "description_tr": "80 GHz temassız radar seviye sensörü, 0-15m, Bluetooth kurulumu — balast ve tatlı su tankı monitoring.",
       "longDescription": "Strong upgrade over float and ultrasonic in HFO and dirty bilge service. Built-in echo curve diagnostics.",
       "image": "/assets/supply/vegapuls-c21.jpg",
-      "specs": { "voltage": "12-35V DC loop", "current": "4-20 mA", "power": "n/a", "frequency": "80 GHz radar", "ip": "IP66/IP68", "tempRange": "-40 to +80 degC", "weight": "0.5 kg" },
-      "applications": ["Ballast tank level", "Fresh water tank", "Bilge well monitoring"],
-      "compatibleSystems": ["Vessel AMS/IAS", "Tank gauging panel"],
+      "specs": {
+        "voltage": "12-35V DC loop",
+        "current": "4-20 mA",
+        "power": "n/a",
+        "frequency": "80 GHz radar",
+        "ip": "IP66/IP68",
+        "tempRange": "-40 to +80 degC",
+        "weight": "0.5 kg"
+      },
+      "applications": [
+        "Ballast tank level",
+        "Fresh water tank",
+        "Bilge well monitoring"
+      ],
+      "compatibleSystems": [
+        "Vessel AMS/IAS",
+        "Tank gauging panel"
+      ],
       "availability": "available-supplier",
       "in_stock": false,
       "source": "amazon",
@@ -685,7 +1138,13 @@
       "equivalents": [],
       "deliveryEstimate": "1-2 weeks ex-EU",
       "imageHint": "Compact plastic radar sensor with threaded mount.",
-      "tags": ["radar-level", "vega", "vegapuls", "tank-level", "ballast"],
+      "tags": [
+        "radar-level",
+        "vega",
+        "vegapuls",
+        "tank-level",
+        "ballast"
+      ],
       "disclaimer": "Class approvals: DNV, ABS, Lloyd's, BV."
     },
     {
@@ -697,7 +1156,9 @@
       "name_tr": "Pt100 RTD Sıcaklık Probu, Marin Kullanım",
       "brand": "WIKA",
       "partNumber": "TR10-J",
-      "alternativePartNumbers": ["TR10-J-MA-X3GASN"],
+      "alternativePartNumbers": [
+        "TR10-J-MA-X3GASN"
+      ],
       "category": "marine-sensors",
       "category_slug": "marine-electric",
       "subcategory_slug": "marine-sensors",
@@ -706,9 +1167,23 @@
       "description_tr": "Pt100 4-telli RTD termo kuyulu, 1/3 DIN class B — motor soğutma ve yağ hizmeti.",
       "longDescription": "Standard Pt100 for engine alarm/trip duty per IACS UR M35.",
       "image": "/assets/supply/wika-pt100.jpg",
-      "specs": { "voltage": "passive", "current": "1 mA excitation", "power": "n/a", "frequency": "n/a", "ip": "IP65 head", "tempRange": "-50 to +400 degC", "weight": "0.45 kg" },
-      "applications": ["Main engine jacket cooling", "Lube oil temperature"],
-      "compatibleSystems": ["Engine safety system", "AMS analog input cards"],
+      "specs": {
+        "voltage": "passive",
+        "current": "1 mA excitation",
+        "power": "n/a",
+        "frequency": "n/a",
+        "ip": "IP65 head",
+        "tempRange": "-50 to +400 degC",
+        "weight": "0.45 kg"
+      },
+      "applications": [
+        "Main engine jacket cooling",
+        "Lube oil temperature"
+      ],
+      "compatibleSystems": [
+        "Engine safety system",
+        "AMS analog input cards"
+      ],
       "availability": "in-stock",
       "in_stock": true,
       "source": "amazon",
@@ -716,7 +1191,13 @@
       "equivalents": [],
       "deliveryEstimate": "24-48h ex stock",
       "imageHint": "Stainless temperature probe with junction head.",
-      "tags": ["pt100", "rtd", "temperature", "wika", "engine"],
+      "tags": [
+        "pt100",
+        "rtd",
+        "temperature",
+        "wika",
+        "engine"
+      ],
       "disclaimer": "Confirm insertion length and process connection."
     },
     {
@@ -728,7 +1209,9 @@
       "name_tr": "Aqua Signal Series 55 LED Direk Feneri",
       "brand": "Aqua Signal",
       "partNumber": "55-200-3000",
-      "alternativePartNumbers": ["S55-MAST-LED"],
+      "alternativePartNumbers": [
+        "S55-MAST-LED"
+      ],
       "category": "navigation-lights",
       "category_slug": "marine-electric",
       "subcategory_slug": "navigation-lights",
@@ -737,9 +1220,23 @@
       "description_tr": "COLREG-72 uyumlu LED direk feneri, 225-derece sektör — Akkor S55'in doğrudan retrofiti.",
       "longDescription": "Direct retrofit; lens and housing remain. Wheelmark MED 2014/90/EU approved.",
       "image": "/assets/supply/aqua-signal-s55.jpg",
-      "specs": { "voltage": "24V DC", "current": "0.3 A", "power": "7 W", "frequency": "n/a", "ip": "IP56", "tempRange": "-30 to +55 degC", "weight": "1.6 kg" },
-      "applications": ["Masthead forward nav light", "Tug masthead retrofit"],
-      "compatibleSystems": ["S55 lens housing", "Navigation light panel"],
+      "specs": {
+        "voltage": "24V DC",
+        "current": "0.3 A",
+        "power": "7 W",
+        "frequency": "n/a",
+        "ip": "IP56",
+        "tempRange": "-30 to +55 degC",
+        "weight": "1.6 kg"
+      },
+      "applications": [
+        "Masthead forward nav light",
+        "Tug masthead retrofit"
+      ],
+      "compatibleSystems": [
+        "S55 lens housing",
+        "Navigation light panel"
+      ],
       "availability": "in-stock",
       "in_stock": true,
       "source": "amazon",
@@ -747,7 +1244,13 @@
       "equivalents": [],
       "deliveryEstimate": "24-48h ex stock",
       "imageHint": "Black anodized nav lantern with Fresnel lens.",
-      "tags": ["navigation-light", "aqua-signal", "led", "masthead", "colreg"],
+      "tags": [
+        "navigation-light",
+        "aqua-signal",
+        "led",
+        "masthead",
+        "colreg"
+      ],
       "disclaimer": "Photometric check with surveyor recommended after install."
     },
     {
@@ -759,7 +1262,9 @@
       "name_tr": "Den Haan DHR70N LED Iskele/Sancak Borda Fenerleri (Çift)",
       "brand": "Den Haan Rotterdam",
       "partNumber": "DHR70N-LED-PS",
-      "alternativePartNumbers": ["DHR70-LED"],
+      "alternativePartNumbers": [
+        "DHR70-LED"
+      ],
       "category": "navigation-lights",
       "category_slug": "marine-electric",
       "subcategory_slug": "navigation-lights",
@@ -768,9 +1273,23 @@
       "description_tr": "Kırmızı/yeşil LED borda fenerleri, 112.5-derece sektör — sağlam Hollanda bronz gövde.",
       "longDescription": "LED engine kit drops into existing housing; verify dichroic filter integrity.",
       "image": "/assets/supply/den-haan-dhr70n.jpg",
-      "specs": { "voltage": "24V DC", "current": "0.3 A/light", "power": "7 W/light", "frequency": "n/a", "ip": "IP56", "tempRange": "-30 to +60 degC", "weight": "4.2 kg/light" },
-      "applications": ["Port/starboard nav lights", "OSV side light retrofit"],
-      "compatibleSystems": ["DHR70N bronze housings", "Navigation light panel"],
+      "specs": {
+        "voltage": "24V DC",
+        "current": "0.3 A/light",
+        "power": "7 W/light",
+        "frequency": "n/a",
+        "ip": "IP56",
+        "tempRange": "-30 to +60 degC",
+        "weight": "4.2 kg/light"
+      },
+      "applications": [
+        "Port/starboard nav lights",
+        "OSV side light retrofit"
+      ],
+      "compatibleSystems": [
+        "DHR70N bronze housings",
+        "Navigation light panel"
+      ],
       "availability": "available-supplier",
       "in_stock": false,
       "source": "amazon",
@@ -778,7 +1297,12 @@
       "equivalents": [],
       "deliveryEstimate": "1-2 weeks ex-NL",
       "imageHint": "Pair of bronze marine lanterns red/green.",
-      "tags": ["navigation-light", "den-haan", "side-light", "led"],
+      "tags": [
+        "navigation-light",
+        "den-haan",
+        "side-light",
+        "led"
+      ],
       "disclaimer": "Wheelmark MED approved."
     },
     {
@@ -790,7 +1314,10 @@
       "name_tr": "Stamford MX341 Otomatik Voltaj Regülatörü",
       "brand": "Stamford / Cummins",
       "partNumber": "MX341",
-      "alternativePartNumbers": ["E000-23410", "STAM-MX341"],
+      "alternativePartNumbers": [
+        "E000-23410",
+        "STAM-MX341"
+      ],
       "category": "msb-components",
       "category_slug": "marine-electric",
       "subcategory_slug": "msb-components",
@@ -799,9 +1326,23 @@
       "description_tr": "Stamford HC4/HC5/HC6/HC7 marin alternatörler için AVR — standart jeneratör alan kontrolcüsü.",
       "longDescription": "Most-failed item on bulker generator panels. Verify chassis revision; MX341 has selectable input sensing for PMG vs shunt excitation.",
       "image": "/assets/supply/stamford-mx341.jpg",
-      "specs": { "voltage": "190-264V AC sensing", "current": "4 A continuous", "power": "n/a", "frequency": "50/60Hz", "ip": "IP20 chassis", "tempRange": "-30 to +70 degC", "weight": "0.65 kg" },
-      "applications": ["Stamford HC alternator field", "Auxiliary genset AVR replacement"],
-      "compatibleSystems": ["Stamford HC4/5/6/7 alternators", "PMG and shunt excitation"],
+      "specs": {
+        "voltage": "190-264V AC sensing",
+        "current": "4 A continuous",
+        "power": "n/a",
+        "frequency": "50/60Hz",
+        "ip": "IP20 chassis",
+        "tempRange": "-30 to +70 degC",
+        "weight": "0.65 kg"
+      },
+      "applications": [
+        "Stamford HC alternator field",
+        "Auxiliary genset AVR replacement"
+      ],
+      "compatibleSystems": [
+        "Stamford HC4/5/6/7 alternators",
+        "PMG and shunt excitation"
+      ],
       "availability": "in-stock",
       "in_stock": true,
       "source": "amazon",
@@ -809,7 +1350,13 @@
       "equivalents": [],
       "deliveryEstimate": "24-72h ex stock; AOG air freight available",
       "imageHint": "Green PCB AVR with potentiometers and finned aluminum chassis.",
-      "tags": ["avr", "stamford", "generator", "alternator", "msb"],
+      "tags": [
+        "avr",
+        "stamford",
+        "generator",
+        "alternator",
+        "msb"
+      ],
       "disclaimer": "Confirm PMG vs shunt excitation; align trim pots after install."
     },
     {
@@ -821,7 +1368,10 @@
       "name_tr": "Terasaki AR208S Açık Tip Şalter 800A",
       "brand": "Terasaki",
       "partNumber": "AR208S-800",
-      "alternativePartNumbers": ["AR-208S", "AR208S/800"],
+      "alternativePartNumbers": [
+        "AR-208S",
+        "AR208S/800"
+      ],
       "category": "msb-components",
       "category_slug": "marine-electric",
       "subcategory_slug": "msb-components",
@@ -830,9 +1380,23 @@
       "description_tr": "Açık tip şalter, 800A çerçeve, marin MSB çıkışı — Kore ve Japon yapımı bulkerlerde.",
       "longDescription": "Standard ACB on Hyundai HEC and similar Korean MSB assemblies. Check Trip Unit (AGR-21B/22B) compatibility and arc-chute condition.",
       "image": "/assets/supply/terasaki-ar208s.jpg",
-      "specs": { "voltage": "690V AC", "current": "800 A continuous", "power": "n/a", "frequency": "50/60Hz", "ip": "IP20", "tempRange": "-10 to +50 degC", "weight": "28 kg" },
-      "applications": ["MSB outgoing feeder breaker", "Bow thruster supply ACB"],
-      "compatibleSystems": ["Hyundai HEC MSB", "Generic IEC 60947-2"],
+      "specs": {
+        "voltage": "690V AC",
+        "current": "800 A continuous",
+        "power": "n/a",
+        "frequency": "50/60Hz",
+        "ip": "IP20",
+        "tempRange": "-10 to +50 degC",
+        "weight": "28 kg"
+      },
+      "applications": [
+        "MSB outgoing feeder breaker",
+        "Bow thruster supply ACB"
+      ],
+      "compatibleSystems": [
+        "Hyundai HEC MSB",
+        "Generic IEC 60947-2"
+      ],
       "availability": "rfq-required",
       "in_stock": false,
       "source": "ebay",
@@ -840,7 +1404,12 @@
       "equivalents": [],
       "deliveryEstimate": "3-5 weeks ex-JP/KR",
       "imageHint": "Black draw-out ACB with toggle handle in panel cutout.",
-      "tags": ["acb", "terasaki", "circuit-breaker", "msb"],
+      "tags": [
+        "acb",
+        "terasaki",
+        "circuit-breaker",
+        "msb"
+      ],
       "disclaimer": "Verify trip unit and accessory ordering."
     },
     {
@@ -852,7 +1421,9 @@
       "name_tr": "ABB AF50-30-11 3-Kutuplu Kontaktör",
       "brand": "ABB",
       "partNumber": "AF50-30-11",
-      "alternativePartNumbers": ["1SBL357001R1311"],
+      "alternativePartNumbers": [
+        "1SBL357001R1311"
+      ],
       "category": "breakers-contactors",
       "category_slug": "general-electric",
       "subcategory_slug": "breakers-contactors",
@@ -861,17 +1432,41 @@
       "description_tr": "3-kutuplu AC/DC geniş bant bobinli kontaktör, 50A AC-3 — pompa ve kompresör starterleri.",
       "longDescription": "Wide-band coil eliminates need to stock multiple coil variants. Direct retrofit for older A-line A50-30 contactors. IEC 60947-4-1 compliant.",
       "image": "/assets/supply/abb-af50.jpg",
-      "specs": { "voltage": "690V AC / 100-250V coil", "current": "50A AC-3 / 100A AC-1", "power": "22 kW @400V", "frequency": "50/60Hz", "ip": "IP20", "tempRange": "-40 to +70 degC", "weight": "0.71 kg" },
-      "applications": ["Cargo pump motor starters", "HVAC compressor", "Hydraulic power pack motors"],
-      "compatibleSystems": ["ABB MNS switchboards", "Generic MSB feeders"],
+      "specs": {
+        "voltage": "690V AC / 100-250V coil",
+        "current": "50A AC-3 / 100A AC-1",
+        "power": "22 kW @400V",
+        "frequency": "50/60Hz",
+        "ip": "IP20",
+        "tempRange": "-40 to +70 degC",
+        "weight": "0.71 kg"
+      },
+      "applications": [
+        "Cargo pump motor starters",
+        "HVAC compressor",
+        "Hydraulic power pack motors"
+      ],
+      "compatibleSystems": [
+        "ABB MNS switchboards",
+        "Generic MSB feeders"
+      ],
       "availability": "in-stock",
       "in_stock": true,
       "source": "amazon",
       "source_url": "https://business.amazon.com/industrial-electrical",
-      "equivalents": ["schneider-tesys-lc1d50bd", "siemens-sirius-3rt2036"],
+      "equivalents": [
+        "schneider-tesys-lc1d50bd",
+        "siemens-sirius-3rt2036"
+      ],
       "deliveryEstimate": "24-48h ex stock",
       "imageHint": "Black 3-pole industrial contactor with silver terminals.",
-      "tags": ["contactor", "abb", "motor-control", "switchboard", "af-series"],
+      "tags": [
+        "contactor",
+        "abb",
+        "motor-control",
+        "switchboard",
+        "af-series"
+      ],
       "disclaimer": "DNV, ABS, Lloyd's, BV approvals on request."
     },
     {
@@ -883,7 +1478,9 @@
       "name_tr": "Schneider TeSys D LC1D18BD Kontaktör",
       "brand": "Schneider Electric",
       "partNumber": "LC1D18BD",
-      "alternativePartNumbers": ["LC1-D18BD"],
+      "alternativePartNumbers": [
+        "LC1-D18BD"
+      ],
       "category": "breakers-contactors",
       "category_slug": "general-electric",
       "subcategory_slug": "breakers-contactors",
@@ -892,17 +1489,39 @@
       "description_tr": "TeSys D serisi 3-kutuplu kontaktör, 18A AC-3, 24V DC bobin — galley ve HVAC starterleri.",
       "longDescription": "D-frame footprint identical to older Telemecanique LC1-D18. Auxiliary contact block LADN11 sold separately.",
       "image": "/assets/supply/schneider-lc1d18.jpg",
-      "specs": { "voltage": "690V AC / 24V DC coil", "current": "18A AC-3", "power": "7.5 kW @400V", "frequency": "50/60Hz", "ip": "IP20", "tempRange": "-40 to +60 degC", "weight": "0.32 kg" },
-      "applications": ["Galley equipment starters", "Small fan/pump motors", "AHU damper actuators"],
-      "compatibleSystems": ["Schneider Prisma/Okken switchboards"],
+      "specs": {
+        "voltage": "690V AC / 24V DC coil",
+        "current": "18A AC-3",
+        "power": "7.5 kW @400V",
+        "frequency": "50/60Hz",
+        "ip": "IP20",
+        "tempRange": "-40 to +60 degC",
+        "weight": "0.32 kg"
+      },
+      "applications": [
+        "Galley equipment starters",
+        "Small fan/pump motors",
+        "AHU damper actuators"
+      ],
+      "compatibleSystems": [
+        "Schneider Prisma/Okken switchboards"
+      ],
       "availability": "in-stock",
       "in_stock": true,
       "source": "amazon",
       "source_url": "https://business.amazon.com/industrial-electrical",
-      "equivalents": ["abb-af50-30-11", "siemens-sirius-3rt2026"],
+      "equivalents": [
+        "abb-af50-30-11",
+        "siemens-sirius-3rt2026"
+      ],
       "deliveryEstimate": "24-48h ex stock",
       "imageHint": "Compact DIN-rail contactor with green Schneider label.",
-      "tags": ["contactor", "schneider", "tesys", "24vdc"],
+      "tags": [
+        "contactor",
+        "schneider",
+        "tesys",
+        "24vdc"
+      ],
       "disclaimer": "Marine type approval on request from Schneider."
     },
     {
@@ -914,7 +1533,9 @@
       "name_tr": "Siemens SIRIUS 3RT2026-1BB40 Güç Kontaktörü",
       "brand": "Siemens",
       "partNumber": "3RT2026-1BB40",
-      "alternativePartNumbers": ["3RT20261BB40"],
+      "alternativePartNumbers": [
+        "3RT20261BB40"
+      ],
       "category": "breakers-contactors",
       "category_slug": "general-electric",
       "subcategory_slug": "breakers-contactors",
@@ -923,17 +1544,40 @@
       "description_tr": "SIRIUS S0 güç kontaktörü, 25A AC-3, 24V DC bobin — yaygın feeder/starter cihazı.",
       "longDescription": "30M mechanical operating cycles. SIVACON 8PS-compatible. UL/CSA listed; marine approvals on request.",
       "image": "/assets/supply/siemens-3rt2026.jpg",
-      "specs": { "voltage": "690V AC / 24V DC", "current": "25A AC-3", "power": "11 kW @400V", "frequency": "50/60Hz", "ip": "IP20", "tempRange": "-25 to +60 degC", "weight": "0.48 kg" },
-      "applications": ["Fresh water pump starters", "Lube oil purifier feed"],
-      "compatibleSystems": ["Siemens SIVACON 8PS", "Third-party S0-frame MCCs"],
+      "specs": {
+        "voltage": "690V AC / 24V DC",
+        "current": "25A AC-3",
+        "power": "11 kW @400V",
+        "frequency": "50/60Hz",
+        "ip": "IP20",
+        "tempRange": "-25 to +60 degC",
+        "weight": "0.48 kg"
+      },
+      "applications": [
+        "Fresh water pump starters",
+        "Lube oil purifier feed"
+      ],
+      "compatibleSystems": [
+        "Siemens SIVACON 8PS",
+        "Third-party S0-frame MCCs"
+      ],
       "availability": "available-supplier",
       "in_stock": false,
       "source": "amazon",
       "source_url": "https://business.amazon.com/industrial-electrical",
-      "equivalents": ["abb-af50-30-11", "schneider-tesys-lc1d18bd"],
+      "equivalents": [
+        "abb-af50-30-11",
+        "schneider-tesys-lc1d18bd"
+      ],
       "deliveryEstimate": "3-5 days ex-EU",
       "imageHint": "Dark-grey SIRIUS contactor with red coil terminal cover.",
-      "tags": ["contactor", "siemens", "sirius", "s0", "motor-starter"],
+      "tags": [
+        "contactor",
+        "siemens",
+        "sirius",
+        "s0",
+        "motor-starter"
+      ],
       "disclaimer": "DNV/ABS/Lloyd's approvals available."
     },
     {
@@ -945,7 +1589,9 @@
       "name_tr": "Mitsubishi NF250-CV 3P 250A MCCB",
       "brand": "Mitsubishi Electric",
       "partNumber": "NF250-CV-3P-250A",
-      "alternativePartNumbers": ["NF250-CV"],
+      "alternativePartNumbers": [
+        "NF250-CV"
+      ],
       "category": "breakers-contactors",
       "category_slug": "general-electric",
       "subcategory_slug": "breakers-contactors",
@@ -954,9 +1600,23 @@
       "description_tr": "Kompakt tip şalter, 250A çerçeve, 3-kutuplu, 36kA Icu — Asya yapımı MSB beslemeleri.",
       "longDescription": "Direct successor to NF250-SP/NF250-S. Auxiliary contacts and shunt trip ordered separately.",
       "image": "/assets/supply/mitsubishi-nf250.jpg",
-      "specs": { "voltage": "690V AC", "current": "250 A", "power": "n/a", "frequency": "50/60Hz", "ip": "IP20 front", "tempRange": "-10 to +50 degC", "weight": "2.6 kg" },
-      "applications": ["MSB outgoing feeders", "Bow thruster supply"],
-      "compatibleSystems": ["Hyundai HEC MSB", "Hitachi marine MSB"],
+      "specs": {
+        "voltage": "690V AC",
+        "current": "250 A",
+        "power": "n/a",
+        "frequency": "50/60Hz",
+        "ip": "IP20 front",
+        "tempRange": "-10 to +50 degC",
+        "weight": "2.6 kg"
+      },
+      "applications": [
+        "MSB outgoing feeders",
+        "Bow thruster supply"
+      ],
+      "compatibleSystems": [
+        "Hyundai HEC MSB",
+        "Hitachi marine MSB"
+      ],
       "availability": "available-supplier",
       "in_stock": false,
       "source": "ebay",
@@ -964,7 +1624,12 @@
       "equivalents": [],
       "deliveryEstimate": "5-10 days ex-Japan/Singapore",
       "imageHint": "Beige Mitsubishi MCCB panel-mounted.",
-      "tags": ["mccb", "mitsubishi", "circuit-breaker", "nf-series"],
+      "tags": [
+        "mccb",
+        "mitsubishi",
+        "circuit-breaker",
+        "nf-series"
+      ],
       "disclaimer": "NK, DNV, ABS approvals available."
     },
     {
@@ -976,7 +1641,9 @@
       "name_tr": "Eaton PN2 Serisi 160A MCCB",
       "brand": "Eaton",
       "partNumber": "PN2-160",
-      "alternativePartNumbers": ["PN2-3-160"],
+      "alternativePartNumbers": [
+        "PN2-3-160"
+      ],
       "category": "breakers-contactors",
       "category_slug": "general-electric",
       "subcategory_slug": "breakers-contactors",
@@ -985,9 +1652,22 @@
       "description_tr": "160A 3-kutuplu kompakt tip şalter — alt dağıtım beslemesi.",
       "longDescription": "Workhorse mid-frame MCCB for engine room sub-distribution. Thermal-magnetic trip; field-adjustable.",
       "image": "/assets/supply/eaton-pn2.jpg",
-      "specs": { "voltage": "690V AC", "current": "160 A", "power": "n/a", "frequency": "50/60Hz", "ip": "IP20", "tempRange": "-10 to +55 degC", "weight": "1.6 kg" },
-      "applications": ["Sub-distribution feeder", "MCC incomer"],
-      "compatibleSystems": ["Generic IEC 60947-2 panels"],
+      "specs": {
+        "voltage": "690V AC",
+        "current": "160 A",
+        "power": "n/a",
+        "frequency": "50/60Hz",
+        "ip": "IP20",
+        "tempRange": "-10 to +55 degC",
+        "weight": "1.6 kg"
+      },
+      "applications": [
+        "Sub-distribution feeder",
+        "MCC incomer"
+      ],
+      "compatibleSystems": [
+        "Generic IEC 60947-2 panels"
+      ],
       "availability": "in-stock",
       "in_stock": true,
       "source": "amazon",
@@ -995,7 +1675,12 @@
       "equivalents": [],
       "deliveryEstimate": "24-72h",
       "imageHint": "Grey Eaton MCCB with toggle handle.",
-      "tags": ["mccb", "eaton", "circuit-breaker", "pn2"],
+      "tags": [
+        "mccb",
+        "eaton",
+        "circuit-breaker",
+        "pn2"
+      ],
       "disclaimer": "Confirm trip curve and aux contact requirement."
     },
     {
@@ -1007,7 +1692,9 @@
       "name_tr": "ABB M3BP 132SMB4 Marin IE3 Motor 7.5 kW",
       "brand": "ABB",
       "partNumber": "M3BP-132SMB4-B3",
-      "alternativePartNumbers": ["3GBP132216-ASB"],
+      "alternativePartNumbers": [
+        "3GBP132216-ASB"
+      ],
       "category": "motors-drives",
       "category_slug": "general-electric",
       "subcategory_slug": "motors-drives",
@@ -1016,9 +1703,25 @@
       "description_tr": "IE3 dökme demir 7.5 kW 4-kutuplu marin motor, IP55, B3 montaj — pompa, fan, kompresör.",
       "longDescription": "Marine paint system C5-M. Confirm shaft height, mounting type (B3/B5/B14), and starting method.",
       "image": "/assets/supply/abb-m3bp.jpg",
-      "specs": { "voltage": "380-440V AC 3-ph", "current": "14.5 A @400V", "power": "7.5 kW", "frequency": "50/60Hz", "ip": "IP55", "tempRange": "-20 to +55 degC", "weight": "62 kg" },
-      "applications": ["Ballast pump motor", "Sanitary discharge", "AHU fan"],
-      "compatibleSystems": ["DOL starter", "Star-delta", "VFD-fed packages"],
+      "specs": {
+        "voltage": "380-440V AC 3-ph",
+        "current": "14.5 A @400V",
+        "power": "7.5 kW",
+        "frequency": "50/60Hz",
+        "ip": "IP55",
+        "tempRange": "-20 to +55 degC",
+        "weight": "62 kg"
+      },
+      "applications": [
+        "Ballast pump motor",
+        "Sanitary discharge",
+        "AHU fan"
+      ],
+      "compatibleSystems": [
+        "DOL starter",
+        "Star-delta",
+        "VFD-fed packages"
+      ],
       "availability": "available-supplier",
       "in_stock": false,
       "source": "amazon",
@@ -1026,7 +1729,13 @@
       "equivalents": [],
       "deliveryEstimate": "2-4 weeks ex-FI/EE",
       "imageHint": "ABB navy-blue cast-iron motor on aluminum base.",
-      "tags": ["motor", "abb", "marine-motor", "ie3", "m3bp"],
+      "tags": [
+        "motor",
+        "abb",
+        "marine-motor",
+        "ie3",
+        "m3bp"
+      ],
       "disclaimer": "Class approvals available."
     },
     {
@@ -1038,7 +1747,9 @@
       "name_tr": "Vacon 100 FLOW 22kW Sürücü",
       "brand": "Danfoss / Vacon",
       "partNumber": "VACON0100-3L-0046-4-FLOW",
-      "alternativePartNumbers": ["VACON-100-22KW"],
+      "alternativePartNumbers": [
+        "VACON-100-22KW"
+      ],
       "category": "motors-drives",
       "category_slug": "general-electric",
       "subcategory_slug": "motors-drives",
@@ -1047,9 +1758,23 @@
       "description_tr": "22kW değişken frekanslı sürücü, pompa/fan görevi için optimize — deniz suyu ve HVAC pompaları.",
       "longDescription": "Pump/fan profile with sleep mode and multi-pump cascade. Modbus/PROFINET on board.",
       "image": "/assets/supply/vacon-100-flow.jpg",
-      "specs": { "voltage": "380-500V AC 3-ph", "current": "46 A", "power": "22 kW", "frequency": "0-320 Hz output", "ip": "IP21 (IP54 option)", "tempRange": "-10 to +50 degC", "weight": "14 kg" },
-      "applications": ["Sea water cooling pump VFD", "HVAC AHU fan drive"],
-      "compatibleSystems": ["Modbus/PROFINET AMS", "Pump cascade"],
+      "specs": {
+        "voltage": "380-500V AC 3-ph",
+        "current": "46 A",
+        "power": "22 kW",
+        "frequency": "0-320 Hz output",
+        "ip": "IP21 (IP54 option)",
+        "tempRange": "-10 to +50 degC",
+        "weight": "14 kg"
+      },
+      "applications": [
+        "Sea water cooling pump VFD",
+        "HVAC AHU fan drive"
+      ],
+      "compatibleSystems": [
+        "Modbus/PROFINET AMS",
+        "Pump cascade"
+      ],
       "availability": "available-supplier",
       "in_stock": false,
       "source": "amazon",
@@ -1057,7 +1782,13 @@
       "equivalents": [],
       "deliveryEstimate": "1-2 weeks ex-EU",
       "imageHint": "Grey Vacon VFD with display module on top.",
-      "tags": ["vfd", "vacon", "danfoss", "drive", "pump"],
+      "tags": [
+        "vfd",
+        "vacon",
+        "danfoss",
+        "drive",
+        "pump"
+      ],
       "disclaimer": "Confirm motor rating and EMC filter requirement."
     },
     {
@@ -1069,7 +1800,9 @@
       "name_tr": "Lapp Olflex Marine FHF 4x2.5 mm² Güç Kablosu",
       "brand": "Lapp / Olflex",
       "partNumber": "OLFLEX-MARINE-FHF-4x2.5",
-      "alternativePartNumbers": ["FHF-4G2.5-MARINE"],
+      "alternativePartNumbers": [
+        "FHF-4G2.5-MARINE"
+      ],
       "category": "cables-glands",
       "category_slug": "general-electric",
       "subcategory_slug": "cables-glands",
@@ -1078,9 +1811,24 @@
       "description_tr": "Halojensiz alev geciktirici marin güç kablosu, 4-damar x 2.5 mm² — IEC 60092-353.",
       "longDescription": "Tinned copper conductors, mica-glass barrier. Sold on 100m/500m drums.",
       "image": "/assets/supply/olflex-marine-fhf.jpg",
-      "specs": { "voltage": "0.6/1 kV", "current": "31 A in air", "power": "n/a", "frequency": "50/60Hz", "ip": "n/a", "tempRange": "-30 to +90 degC", "weight": "0.18 kg/m" },
-      "applications": ["Sub-distribution feeders", "Motor branch circuits", "Lighting circuit mains"],
-      "compatibleSystems": ["MSB outgoing feeds", "Cable tray systems"],
+      "specs": {
+        "voltage": "0.6/1 kV",
+        "current": "31 A in air",
+        "power": "n/a",
+        "frequency": "50/60Hz",
+        "ip": "n/a",
+        "tempRange": "-30 to +90 degC",
+        "weight": "0.18 kg/m"
+      },
+      "applications": [
+        "Sub-distribution feeders",
+        "Motor branch circuits",
+        "Lighting circuit mains"
+      ],
+      "compatibleSystems": [
+        "MSB outgoing feeds",
+        "Cable tray systems"
+      ],
       "availability": "in-stock",
       "in_stock": true,
       "source": "amazon",
@@ -1088,7 +1836,12 @@
       "equivalents": [],
       "deliveryEstimate": "24-72h ex stock",
       "imageHint": "Coiled marine cable on wooden drum.",
-      "tags": ["cable", "olflex", "marine-cable", "fhf"],
+      "tags": [
+        "cable",
+        "olflex",
+        "marine-cable",
+        "fhf"
+      ],
       "disclaimer": "DNV/ABS/Lloyd's certifications available."
     },
     {
@@ -1100,7 +1853,9 @@
       "name_tr": "Hawke 501/453 RAC ATEX Kablo Rakoru Boy A",
       "brand": "Hawke International",
       "partNumber": "501/453/RAC/A/M20",
-      "alternativePartNumbers": ["501-453-RAC-A"],
+      "alternativePartNumbers": [
+        "501-453-RAC-A"
+      ],
       "category": "cables-glands",
       "category_slug": "general-electric",
       "subcategory_slug": "cables-glands",
@@ -1109,9 +1864,23 @@
       "description_tr": "Ex de/Ex e bariyer kablo rakoru, M20 — tanker ve pompa odalarında Zone 1/2.",
       "longDescription": "Universal barrier gland with compound for SWA cable. IECEx and ATEX approved.",
       "image": "/assets/supply/hawke-gland.jpg",
-      "specs": { "voltage": "n/a", "current": "n/a", "power": "n/a", "frequency": "n/a", "ip": "IP66/IP68", "tempRange": "-60 to +90 degC", "weight": "0.16 kg" },
-      "applications": ["Pump room enclosures", "Tanker deck junction boxes"],
-      "compatibleSystems": ["Ex de/Ex e enclosures", "SWA armored cables"],
+      "specs": {
+        "voltage": "n/a",
+        "current": "n/a",
+        "power": "n/a",
+        "frequency": "n/a",
+        "ip": "IP66/IP68",
+        "tempRange": "-60 to +90 degC",
+        "weight": "0.16 kg"
+      },
+      "applications": [
+        "Pump room enclosures",
+        "Tanker deck junction boxes"
+      ],
+      "compatibleSystems": [
+        "Ex de/Ex e enclosures",
+        "SWA armored cables"
+      ],
       "availability": "available-supplier",
       "in_stock": false,
       "source": "amazon",
@@ -1119,7 +1888,12 @@
       "equivalents": [],
       "deliveryEstimate": "1-2 weeks ex-UK",
       "imageHint": "Nickel-plated brass gland macro photo.",
-      "tags": ["cable-gland", "atex", "hawke", "ex-d"],
+      "tags": [
+        "cable-gland",
+        "atex",
+        "hawke",
+        "ex-d"
+      ],
       "disclaimer": "IECEx, ATEX, UL, CSA approvals."
     },
     {
@@ -1131,7 +1905,9 @@
       "name_tr": "Beijer iX T7B 7-inç Marin HMI",
       "brand": "Beijer Electronics",
       "partNumber": "IX-T7B",
-      "alternativePartNumbers": ["iX-T7B-630002211"],
+      "alternativePartNumbers": [
+        "iX-T7B-630002211"
+      ],
       "category": "control-panels",
       "category_slug": "general-electric",
       "subcategory_slug": "control-panels",
@@ -1140,17 +1916,38 @@
       "description_tr": "7-inç 800x480 TFT HMI, Ethernet + seri — makine dairesi ve skid mimic.",
       "longDescription": "iX runtime supports Siemens, Mitsubishi, AB, Modbus drivers. DNV/ABS/Lloyd's marine type approval.",
       "image": "/assets/supply/beijer-ix-t7b.jpg",
-      "specs": { "voltage": "24V DC", "current": "0.6 A", "power": "14 W", "frequency": "n/a", "ip": "IP66 front", "tempRange": "0 to +50 degC", "weight": "0.85 kg" },
-      "applications": ["Engine control room sub-panels", "BWMS operator HMI"],
-      "compatibleSystems": ["iX Developer", "S7-1200/1500 PLCs"],
+      "specs": {
+        "voltage": "24V DC",
+        "current": "0.6 A",
+        "power": "14 W",
+        "frequency": "n/a",
+        "ip": "IP66 front",
+        "tempRange": "0 to +50 degC",
+        "weight": "0.85 kg"
+      },
+      "applications": [
+        "Engine control room sub-panels",
+        "BWMS operator HMI"
+      ],
+      "compatibleSystems": [
+        "iX Developer",
+        "S7-1200/1500 PLCs"
+      ],
       "availability": "available-supplier",
       "in_stock": false,
       "source": "amazon",
       "source_url": "https://business.amazon.com/industrial-hmi",
-      "equivalents": ["weintek-mt8071ie"],
+      "equivalents": [
+        "weintek-mt8071ie"
+      ],
       "deliveryEstimate": "2-3 weeks ex-EU",
       "imageHint": "Black-framed 7-inch HMI with tank mimic.",
-      "tags": ["hmi", "beijer", "ix-panel", "operator-interface"],
+      "tags": [
+        "hmi",
+        "beijer",
+        "ix-panel",
+        "operator-interface"
+      ],
       "disclaimer": "Project .cxp file required for swap."
     },
     {
@@ -1162,7 +1959,9 @@
       "name_tr": "Weintek MT8071iE 7-inç HMI",
       "brand": "Weintek",
       "partNumber": "MT8071iE",
-      "alternativePartNumbers": ["MT8071iE2"],
+      "alternativePartNumbers": [
+        "MT8071iE2"
+      ],
       "category": "control-panels",
       "category_slug": "general-electric",
       "subcategory_slug": "control-panels",
@@ -1171,17 +1970,38 @@
       "description_tr": "7-inç 800x480 HMI, EasyBuilder Pro — uygun maliyetli OEM panel yedeği.",
       "longDescription": "Wide driver library. Substitute for older Pro-face GP-series and Schneider Magelis on auxiliary skids.",
       "image": "/assets/supply/weintek-mt8071.jpg",
-      "specs": { "voltage": "24V DC", "current": "0.5 A", "power": "12 W", "frequency": "n/a", "ip": "IP65 front", "tempRange": "0 to +50 degC", "weight": "0.78 kg" },
-      "applications": ["Sewage plant HMI", "Hydraulic pack control"],
-      "compatibleSystems": ["EasyBuilder Pro", "Mitsubishi/Siemens/Omron PLCs"],
+      "specs": {
+        "voltage": "24V DC",
+        "current": "0.5 A",
+        "power": "12 W",
+        "frequency": "n/a",
+        "ip": "IP65 front",
+        "tempRange": "0 to +50 degC",
+        "weight": "0.78 kg"
+      },
+      "applications": [
+        "Sewage plant HMI",
+        "Hydraulic pack control"
+      ],
+      "compatibleSystems": [
+        "EasyBuilder Pro",
+        "Mitsubishi/Siemens/Omron PLCs"
+      ],
       "availability": "in-stock",
       "in_stock": true,
       "source": "amazon",
       "source_url": "https://business.amazon.com/industrial-hmi",
-      "equivalents": ["beijer-ix-t7b"],
+      "equivalents": [
+        "beijer-ix-t7b"
+      ],
       "deliveryEstimate": "24-72h ex stock",
       "imageHint": "Slim bezel 7-inch HMI.",
-      "tags": ["hmi", "weintek", "easybuilder", "panel"],
+      "tags": [
+        "hmi",
+        "weintek",
+        "easybuilder",
+        "panel"
+      ],
       "disclaimer": "Limit to auxiliary skids; not type-approved for bridge."
     },
     {
@@ -1193,7 +2013,9 @@
       "name_tr": "NorthStar NSB100FT Blue+ AGM Akü 12V 100Ah",
       "brand": "NorthStar Battery",
       "partNumber": "NSB100FT",
-      "alternativePartNumbers": ["NorthStar-NSB100"],
+      "alternativePartNumbers": [
+        "NorthStar-NSB100"
+      ],
       "category": "batteries-ups",
       "category_slug": "general-electric",
       "subcategory_slug": "batteries-ups",
@@ -1202,9 +2024,23 @@
       "description_tr": "12V 100Ah AGM marin akü, derin döngü — acil start, GMDSS ve UPS banka kullanımı.",
       "longDescription": "TPPL design. Sulphation prevention requires AGM-profile charger. IEC 60896-21/22 compliant.",
       "image": "/assets/supply/northstar-nsb100.jpg",
-      "specs": { "voltage": "12V DC", "current": "1300 A CCA / 100 Ah C20", "power": "n/a", "frequency": "n/a", "ip": "VRLA sealed", "tempRange": "-40 to +60 degC", "weight": "30 kg" },
-      "applications": ["Emergency GMDSS battery", "Emergency lighting"],
-      "compatibleSystems": ["Emergency switchboard battery section", "GMDSS reserve power"],
+      "specs": {
+        "voltage": "12V DC",
+        "current": "1300 A CCA / 100 Ah C20",
+        "power": "n/a",
+        "frequency": "n/a",
+        "ip": "VRLA sealed",
+        "tempRange": "-40 to +60 degC",
+        "weight": "30 kg"
+      },
+      "applications": [
+        "Emergency GMDSS battery",
+        "Emergency lighting"
+      ],
+      "compatibleSystems": [
+        "Emergency switchboard battery section",
+        "GMDSS reserve power"
+      ],
       "availability": "in-stock",
       "in_stock": true,
       "source": "amazon",
@@ -1212,7 +2048,13 @@
       "equivalents": [],
       "deliveryEstimate": "24-72h ex-EU stock",
       "imageHint": "Dark blue AGM battery with top terminals.",
-      "tags": ["battery", "northstar", "agm", "emergency", "gmdss"],
+      "tags": [
+        "battery",
+        "northstar",
+        "agm",
+        "emergency",
+        "gmdss"
+      ],
       "disclaimer": "DNV/Lloyd's/ABS marine certifications available."
     },
     {
@@ -1224,7 +2066,9 @@
       "name_tr": "Effekta MKI 10000 Online UPS Modülü",
       "brand": "Effekta",
       "partNumber": "MKI-10000",
-      "alternativePartNumbers": ["MKI10000"],
+      "alternativePartNumbers": [
+        "MKI10000"
+      ],
       "category": "batteries-ups",
       "category_slug": "general-electric",
       "subcategory_slug": "batteries-ups",
@@ -1233,9 +2077,22 @@
       "description_tr": "10 kVA çift dönüşümlü online UPS, 230V AC — köprü ve kargo kontrol odaları.",
       "longDescription": "Marine-certified. IEC 62040-3. SNMP monitoring. Replace VRLA batteries every 5-7 years.",
       "image": "/assets/supply/effekta-mki.jpg",
-      "specs": { "voltage": "230V AC ±15%", "current": "43 A", "power": "10 kVA / 9 kW", "frequency": "50/60Hz", "ip": "IP20", "tempRange": "0 to +40 degC", "weight": "85 kg" },
-      "applications": ["Bridge electronics UPS", "Cargo control room UPS"],
-      "compatibleSystems": ["Marine ESB sub-distribution"],
+      "specs": {
+        "voltage": "230V AC ±15%",
+        "current": "43 A",
+        "power": "10 kVA / 9 kW",
+        "frequency": "50/60Hz",
+        "ip": "IP20",
+        "tempRange": "0 to +40 degC",
+        "weight": "85 kg"
+      },
+      "applications": [
+        "Bridge electronics UPS",
+        "Cargo control room UPS"
+      ],
+      "compatibleSystems": [
+        "Marine ESB sub-distribution"
+      ],
       "availability": "rfq-required",
       "in_stock": false,
       "source": "manual",
@@ -1243,7 +2100,13 @@
       "equivalents": [],
       "deliveryEstimate": "4-6 weeks ex-EU",
       "imageHint": "Black tall UPS cabinet with LCD.",
-      "tags": ["ups", "effekta", "online", "bridge", "10kva"],
+      "tags": [
+        "ups",
+        "effekta",
+        "online",
+        "bridge",
+        "10kva"
+      ],
       "disclaimer": "DNV/BV/Lloyd's certifications available."
     },
     {
@@ -1255,7 +2118,9 @@
       "name_tr": "Megger MIT525 5 kV Yalıtım Direnci Test Cihazı",
       "brand": "Megger",
       "partNumber": "MIT525",
-      "alternativePartNumbers": ["MIT-525"],
+      "alternativePartNumbers": [
+        "MIT-525"
+      ],
       "category": "test-instruments",
       "category_slug": "general-electric",
       "subcategory_slug": "test-instruments",
@@ -1264,9 +2129,23 @@
       "description_tr": "PI/DAR ile 5 kV dijital yalıtım test cihazı — class sörveyi ve HV motor teşhisi.",
       "longDescription": "ETO/class surveyor tool. Li-ion 8h. ISO 17025 calibration. 12-month calibration interval.",
       "image": "/assets/supply/megger-mit525.jpg",
-      "specs": { "voltage": "250-5000V test", "current": "3 mA max", "power": "Li-ion", "frequency": "n/a", "ip": "IP65", "tempRange": "-20 to +50 degC", "weight": "2.6 kg" },
-      "applications": ["HV shaft generator IR test", "Bow thruster motor IR"],
-      "compatibleSystems": ["Vessel HV 3.3kV/6.6kV", "PowerDB Lite"],
+      "specs": {
+        "voltage": "250-5000V test",
+        "current": "3 mA max",
+        "power": "Li-ion",
+        "frequency": "n/a",
+        "ip": "IP65",
+        "tempRange": "-20 to +50 degC",
+        "weight": "2.6 kg"
+      },
+      "applications": [
+        "HV shaft generator IR test",
+        "Bow thruster motor IR"
+      ],
+      "compatibleSystems": [
+        "Vessel HV 3.3kV/6.6kV",
+        "PowerDB Lite"
+      ],
       "availability": "rfq-required",
       "in_stock": false,
       "source": "amazon",
@@ -1274,7 +2153,12 @@
       "equivalents": [],
       "deliveryEstimate": "3-4 weeks",
       "imageHint": "Yellow rugged insulation tester with LCD.",
-      "tags": ["megger", "insulation-tester", "5kv", "test-instrument"],
+      "tags": [
+        "megger",
+        "insulation-tester",
+        "5kv",
+        "test-instrument"
+      ],
       "disclaimer": "Calibration cert required for class acceptance."
     },
     {
@@ -1286,7 +2170,9 @@
       "name_tr": "Fluke 1587 FC Yalıtım Multimetresi",
       "brand": "Fluke",
       "partNumber": "FLUKE-1587 FC",
-      "alternativePartNumbers": ["1587FC"],
+      "alternativePartNumbers": [
+        "1587FC"
+      ],
       "category": "test-instruments",
       "category_slug": "general-electric",
       "subcategory_slug": "test-instruments",
@@ -1295,9 +2181,22 @@
       "description_tr": "Birleşik yalıtım test + TRMS multimetre, 50-1000V — günlük ETO aleti.",
       "longDescription": "Fluke Connect wireless logging. ISO 17025 calibration on request.",
       "image": "/assets/supply/fluke-1587fc.jpg",
-      "specs": { "voltage": "1000V AC/DC", "current": "10 A", "power": "9V/NiMH", "frequency": "45-5kHz", "ip": "IP67", "tempRange": "-20 to +55 degC", "weight": "0.55 kg" },
-      "applications": ["LV motor IR test", "Cable continuity"],
-      "compatibleSystems": ["Fluke Connect app"],
+      "specs": {
+        "voltage": "1000V AC/DC",
+        "current": "10 A",
+        "power": "9V/NiMH",
+        "frequency": "45-5kHz",
+        "ip": "IP67",
+        "tempRange": "-20 to +55 degC",
+        "weight": "0.55 kg"
+      },
+      "applications": [
+        "LV motor IR test",
+        "Cable continuity"
+      ],
+      "compatibleSystems": [
+        "Fluke Connect app"
+      ],
       "availability": "in-stock",
       "in_stock": true,
       "source": "amazon",
@@ -1305,7 +2204,12 @@
       "equivalents": [],
       "deliveryEstimate": "24-48h ex stock",
       "imageHint": "Yellow/grey Fluke handheld with leads.",
-      "tags": ["fluke", "multimeter", "insulation-tester", "eto-tool"],
+      "tags": [
+        "fluke",
+        "multimeter",
+        "insulation-tester",
+        "eto-tool"
+      ],
       "disclaimer": "Calibration cert on request."
     },
     {
@@ -1317,7 +2221,9 @@
       "name_tr": "Phoenix Contact UT 2,5 Klemens (50'li Paket)",
       "brand": "Phoenix Contact",
       "partNumber": "UT 2,5",
-      "alternativePartNumbers": ["3044090"],
+      "alternativePartNumbers": [
+        "3044090"
+      ],
       "category": "electrical-spares",
       "category_slug": "general-electric",
       "subcategory_slug": "electrical-spares",
@@ -1326,9 +2232,23 @@
       "description_tr": "Vidalı sıkıştırma DIN-ray klemens, 2.5 mm² — evrensel pano yedeği.",
       "longDescription": "Tin-plated copper. DNV/BV/ABS marine type approvals. IEC 60947-7-1.",
       "image": "/assets/supply/phoenix-ut25.jpg",
-      "specs": { "voltage": "800V industrial", "current": "24 A", "power": "n/a", "frequency": "n/a", "ip": "IP20", "tempRange": "-60 to +110 degC", "weight": "0.012 kg/unit" },
-      "applications": ["Junction box terminals", "MCC internal wiring"],
-      "compatibleSystems": ["DIN-rail TS35", "Phoenix UT-series accessories"],
+      "specs": {
+        "voltage": "800V industrial",
+        "current": "24 A",
+        "power": "n/a",
+        "frequency": "n/a",
+        "ip": "IP20",
+        "tempRange": "-60 to +110 degC",
+        "weight": "0.012 kg/unit"
+      },
+      "applications": [
+        "Junction box terminals",
+        "MCC internal wiring"
+      ],
+      "compatibleSystems": [
+        "DIN-rail TS35",
+        "Phoenix UT-series accessories"
+      ],
       "availability": "in-stock",
       "in_stock": true,
       "source": "amazon",
@@ -1336,7 +2256,12 @@
       "equivalents": [],
       "deliveryEstimate": "24-48h ex stock",
       "imageHint": "Row of grey screw-clamp terminals on rail.",
-      "tags": ["terminal-block", "phoenix-contact", "din-rail", "ship-spare"],
+      "tags": [
+        "terminal-block",
+        "phoenix-contact",
+        "din-rail",
+        "ship-spare"
+      ],
       "disclaimer": "End plates and jumpers ordered separately."
     },
     {
@@ -1348,7 +2273,9 @@
       "name_tr": "ASCO Numatics 8210G094 2-Yollu Solenoid Vana",
       "brand": "ASCO Numatics (Emerson)",
       "partNumber": "8210G094",
-      "alternativePartNumbers": ["8210-G094"],
+      "alternativePartNumbers": [
+        "8210-G094"
+      ],
       "category": "valves-solenoid",
       "category_slug": "general-marine",
       "subcategory_slug": "valves-solenoid",
@@ -1357,9 +2284,24 @@
       "description_tr": "Pirinç gövde 3/4-inç NK solenoid vana, 24V DC — tatlı su, deniz suyu, basınçlı hava.",
       "longDescription": "Pilot-operated. Coil replaceable (099257-001). Install 100-mesh strainer upstream.",
       "image": "/assets/supply/asco-8210g.jpg",
-      "specs": { "voltage": "24V DC coil", "current": "0.46 A inrush", "power": "11 W", "frequency": "n/a", "ip": "IP65", "tempRange": "-40 to +82 degC", "weight": "1.8 kg" },
-      "applications": ["Hydrophore tank fill", "Deck wash isolation", "Sanitary flush"],
-      "compatibleSystems": ["Fresh water systems", "Engine room air mains"],
+      "specs": {
+        "voltage": "24V DC coil",
+        "current": "0.46 A inrush",
+        "power": "11 W",
+        "frequency": "n/a",
+        "ip": "IP65",
+        "tempRange": "-40 to +82 degC",
+        "weight": "1.8 kg"
+      },
+      "applications": [
+        "Hydrophore tank fill",
+        "Deck wash isolation",
+        "Sanitary flush"
+      ],
+      "compatibleSystems": [
+        "Fresh water systems",
+        "Engine room air mains"
+      ],
       "availability": "in-stock",
       "in_stock": true,
       "source": "amazon",
@@ -1367,7 +2309,13 @@
       "equivalents": [],
       "deliveryEstimate": "24-72h ex stock",
       "imageHint": "Brass-bodied solenoid valve with DIN coil.",
-      "tags": ["solenoid-valve", "asco", "numatics", "2-way", "brass"],
+      "tags": [
+        "solenoid-valve",
+        "asco",
+        "numatics",
+        "2-way",
+        "brass"
+      ],
       "disclaimer": "Confirm coil voltage and orifice size."
     },
     {
@@ -1379,7 +2327,9 @@
       "name_tr": "Bürkert 6213 EV Diyafram Solenoid Vana",
       "brand": "Bürkert",
       "partNumber": "6213-EV-NBR",
-      "alternativePartNumbers": ["6213EV"],
+      "alternativePartNumbers": [
+        "6213EV"
+      ],
       "category": "valves-solenoid",
       "category_slug": "general-marine",
       "subcategory_slug": "valves-solenoid",
@@ -1388,17 +2338,36 @@
       "description_tr": "Servo destekli 2/2 yollu diyafram solenoid, pirinç gövde — kullanım suyu ve hava.",
       "longDescription": "Servo-assisted operation reduces inrush load. Standard NBR or FKM diaphragm.",
       "image": "/assets/supply/burkert-6213.jpg",
-      "specs": { "voltage": "24V DC / 230V AC", "current": "0.3 A", "power": "8 W", "frequency": "n/a", "ip": "IP65", "tempRange": "-10 to +90 degC", "weight": "0.8 kg" },
-      "applications": ["Sanitary water systems", "Reverse osmosis water units"],
-      "compatibleSystems": ["Standard hose/pipe systems"],
+      "specs": {
+        "voltage": "24V DC / 230V AC",
+        "current": "0.3 A",
+        "power": "8 W",
+        "frequency": "n/a",
+        "ip": "IP65",
+        "tempRange": "-10 to +90 degC",
+        "weight": "0.8 kg"
+      },
+      "applications": [
+        "Sanitary water systems",
+        "Reverse osmosis water units"
+      ],
+      "compatibleSystems": [
+        "Standard hose/pipe systems"
+      ],
       "availability": "available-supplier",
       "in_stock": false,
       "source": "amazon",
       "source_url": "https://business.amazon.com/marine-valves",
-      "equivalents": ["asco-numatics-8210g094-solenoid"],
+      "equivalents": [
+        "asco-numatics-8210g094-solenoid"
+      ],
       "deliveryEstimate": "1-2 weeks ex-DE",
       "imageHint": "Brass diaphragm valve with cylindrical coil.",
-      "tags": ["solenoid-valve", "burkert", "diaphragm"],
+      "tags": [
+        "solenoid-valve",
+        "burkert",
+        "diaphragm"
+      ],
       "disclaimer": "Confirm diaphragm material vs fluid."
     },
     {
@@ -1410,7 +2379,9 @@
       "name_tr": "ebm-papst W3G300 Tüp-Eksenel Fan (EC)",
       "brand": "ebm-papst",
       "partNumber": "W3G300-EW02-02",
-      "alternativePartNumbers": ["W3G300EW0202"],
+      "alternativePartNumbers": [
+        "W3G300EW0202"
+      ],
       "category": "fans-ventilation",
       "category_slug": "general-marine",
       "subcategory_slug": "fans-ventilation",
@@ -1419,9 +2390,23 @@
       "description_tr": "300mm EC tahrikli tüp-eksenel fan, 24/48V DC, 2500 m³/h — makine dairesi AHU ve dolap soğutma.",
       "longDescription": "EC motor with 0-10V speed input. 60,000+h bearing life.",
       "image": "/assets/supply/ebm-papst-w3g300.jpg",
-      "specs": { "voltage": "24V or 48V DC", "current": "5.2 A @48V", "power": "250 W", "frequency": "n/a", "ip": "IP54", "tempRange": "-25 to +60 degC", "weight": "5.8 kg" },
-      "applications": ["Electronics cabinet cooling", "Small AHU section"],
-      "compatibleSystems": ["0-10V speed control", "VFD cabinet ventilation"],
+      "specs": {
+        "voltage": "24V or 48V DC",
+        "current": "5.2 A @48V",
+        "power": "250 W",
+        "frequency": "n/a",
+        "ip": "IP54",
+        "tempRange": "-25 to +60 degC",
+        "weight": "5.8 kg"
+      },
+      "applications": [
+        "Electronics cabinet cooling",
+        "Small AHU section"
+      ],
+      "compatibleSystems": [
+        "0-10V speed control",
+        "VFD cabinet ventilation"
+      ],
       "availability": "available-supplier",
       "in_stock": false,
       "source": "amazon",
@@ -1429,7 +2414,12 @@
       "equivalents": [],
       "deliveryEstimate": "2-3 weeks ex-DE",
       "imageHint": "Black 300mm axial fan with EC motor pod.",
-      "tags": ["fan", "ebm-papst", "axial-fan", "ec-motor"],
+      "tags": [
+        "fan",
+        "ebm-papst",
+        "axial-fan",
+        "ec-motor"
+      ],
       "disclaimer": "Confirm voltage variant."
     },
     {
@@ -1441,7 +2431,9 @@
       "name_tr": "Witt&Sun Marin Eksenel Sintine Fanı 200mm",
       "brand": "Witt&Sun",
       "partNumber": "WS-AX-200-3F",
-      "alternativePartNumbers": ["WS-AX-200"],
+      "alternativePartNumbers": [
+        "WS-AX-200"
+      ],
       "category": "fans-ventilation",
       "category_slug": "general-marine",
       "subcategory_slug": "fans-ventilation",
@@ -1450,9 +2442,22 @@
       "description_tr": "200mm 3-fazlı eksenel sintine fanı, IP55 marin — makine dairesi ve sintine havalandırması.",
       "longDescription": "Marine paint system; corrosion-resistant casing. DOL starter compatible.",
       "image": "/assets/supply/witt-sun-200.jpg",
-      "specs": { "voltage": "400V AC 3-ph", "current": "1.1 A", "power": "550 W", "frequency": "50/60Hz", "ip": "IP55", "tempRange": "-20 to +55 degC", "weight": "12 kg" },
-      "applications": ["Engine room exhaust fan", "Bilge ventilation"],
-      "compatibleSystems": ["DOL starter buckets"],
+      "specs": {
+        "voltage": "400V AC 3-ph",
+        "current": "1.1 A",
+        "power": "550 W",
+        "frequency": "50/60Hz",
+        "ip": "IP55",
+        "tempRange": "-20 to +55 degC",
+        "weight": "12 kg"
+      },
+      "applications": [
+        "Engine room exhaust fan",
+        "Bilge ventilation"
+      ],
+      "compatibleSystems": [
+        "DOL starter buckets"
+      ],
       "availability": "available-supplier",
       "in_stock": false,
       "source": "ebay",
@@ -1460,7 +2465,13 @@
       "equivalents": [],
       "deliveryEstimate": "2-3 weeks ex-EU",
       "imageHint": "Galvanized axial fan with mounting flange.",
-      "tags": ["fan", "witt-sun", "axial-fan", "bilge", "marine"],
+      "tags": [
+        "fan",
+        "witt-sun",
+        "axial-fan",
+        "bilge",
+        "marine"
+      ],
       "disclaimer": "Confirm voltage and rotation direction."
     },
     {
@@ -1472,7 +2483,9 @@
       "name_tr": "FCI LS8000 Termal Seviye Şalteri",
       "brand": "FCI Fluid Components",
       "partNumber": "LS8000-FCI",
-      "alternativePartNumbers": ["LS-8000"],
+      "alternativePartNumbers": [
+        "LS-8000"
+      ],
       "category": "engine-room-consumables",
       "category_slug": "general-marine",
       "subcategory_slug": "engine-room-consumables",
@@ -1481,9 +2494,23 @@
       "description_tr": "Termal dağılım prensipli seviye şalteri — yakıt, yağ ve sintine için yüksek/düşük alarm.",
       "longDescription": "No moving parts. Robust against foaming/coating. 316L SS wetted.",
       "image": "/assets/supply/fci-ls8000.jpg",
-      "specs": { "voltage": "24V DC / 115-230V AC", "current": "0.2 A", "power": "5 W", "frequency": "50/60Hz", "ip": "IP66", "tempRange": "-40 to +175 degC", "weight": "1.1 kg" },
-      "applications": ["FO service tank alarm", "Sludge tank high alarm"],
-      "compatibleSystems": ["AMS/IAS DI cards", "Bilge alarm panel"],
+      "specs": {
+        "voltage": "24V DC / 115-230V AC",
+        "current": "0.2 A",
+        "power": "5 W",
+        "frequency": "50/60Hz",
+        "ip": "IP66",
+        "tempRange": "-40 to +175 degC",
+        "weight": "1.1 kg"
+      },
+      "applications": [
+        "FO service tank alarm",
+        "Sludge tank high alarm"
+      ],
+      "compatibleSystems": [
+        "AMS/IAS DI cards",
+        "Bilge alarm panel"
+      ],
       "availability": "available-supplier",
       "in_stock": false,
       "source": "manual",
@@ -1491,7 +2518,12 @@
       "equivalents": [],
       "deliveryEstimate": "3-4 weeks ex-US/EU",
       "imageHint": "Stainless cylindrical level switch with ATEX junction box.",
-      "tags": ["level-switch", "fci", "thermal-dispersion", "bilge"],
+      "tags": [
+        "level-switch",
+        "fci",
+        "thermal-dispersion",
+        "bilge"
+      ],
       "disclaimer": "FM/CSA/ATEX approvals available."
     },
     {
@@ -1503,7 +2535,9 @@
       "name_tr": "Klinger SPT Conta Levhası 1.5mm",
       "brand": "Klinger",
       "partNumber": "KLINGER-SPT-1.5",
-      "alternativePartNumbers": ["SPT-1.5MM-SHT"],
+      "alternativePartNumbers": [
+        "SPT-1.5MM-SHT"
+      ],
       "category": "engine-room-consumables",
       "category_slug": "general-marine",
       "subcategory_slug": "engine-room-consumables",
@@ -1512,9 +2546,22 @@
       "description_tr": "Aramid elyaflı conta levhası, 1.5mm, yağ/su/buhar — makine dairesi sızdırmazlık.",
       "longDescription": "Cut to size for flanges and inspection plates. Marine-grade per class.",
       "image": "/assets/supply/klinger-spt.jpg",
-      "specs": { "voltage": "n/a", "current": "n/a", "power": "n/a", "frequency": "n/a", "ip": "n/a", "tempRange": "-100 to +400 degC", "weight": "varies by sheet size" },
-      "applications": ["Pipe flange gaskets", "Inspection plate sealing"],
-      "compatibleSystems": ["Engine room piping systems"],
+      "specs": {
+        "voltage": "n/a",
+        "current": "n/a",
+        "power": "n/a",
+        "frequency": "n/a",
+        "ip": "n/a",
+        "tempRange": "-100 to +400 degC",
+        "weight": "varies by sheet size"
+      },
+      "applications": [
+        "Pipe flange gaskets",
+        "Inspection plate sealing"
+      ],
+      "compatibleSystems": [
+        "Engine room piping systems"
+      ],
       "availability": "in-stock",
       "in_stock": true,
       "source": "amazon",
@@ -1522,7 +2569,12 @@
       "equivalents": [],
       "deliveryEstimate": "24-72h ex stock",
       "imageHint": "Off-white gasket sheet roll.",
-      "tags": ["gasket", "klinger", "sealing", "engine-room"],
+      "tags": [
+        "gasket",
+        "klinger",
+        "sealing",
+        "engine-room"
+      ],
       "disclaimer": "Confirm thickness and material vs flange spec."
     },
     {
@@ -1534,7 +2586,9 @@
       "name_tr": "Marin Güverte Menteşesi, SS316 Ağır Hizmet",
       "brand": "Generic Marine",
       "partNumber": "DK-HING-316",
-      "alternativePartNumbers": ["MARINE-HINGE-316"],
+      "alternativePartNumbers": [
+        "MARINE-HINGE-316"
+      ],
       "category": "deck-mechanical",
       "category_slug": "general-marine",
       "subcategory_slug": "deck-mechanical",
@@ -1543,9 +2597,22 @@
       "description_tr": "316 paslanmaz ağır hizmet güverte menteşesi — dolap kapakları, kaçış kapakları, güverte kabinleri.",
       "longDescription": "Marine 316 SS for salt-water exposure. Through-bolt fixing.",
       "image": "/assets/supply/deck-hinge-316.jpg",
-      "specs": { "voltage": "n/a", "current": "n/a", "power": "n/a", "frequency": "n/a", "ip": "n/a", "tempRange": "ambient", "weight": "0.45 kg" },
-      "applications": ["Locker doors", "Escape hatch covers"],
-      "compatibleSystems": ["Standard deck fittings"],
+      "specs": {
+        "voltage": "n/a",
+        "current": "n/a",
+        "power": "n/a",
+        "frequency": "n/a",
+        "ip": "n/a",
+        "tempRange": "ambient",
+        "weight": "0.45 kg"
+      },
+      "applications": [
+        "Locker doors",
+        "Escape hatch covers"
+      ],
+      "compatibleSystems": [
+        "Standard deck fittings"
+      ],
       "availability": "in-stock",
       "in_stock": true,
       "source": "amazon",
@@ -1553,7 +2620,12 @@
       "equivalents": [],
       "deliveryEstimate": "24-72h ex stock",
       "imageHint": "Polished stainless steel marine hinge.",
-      "tags": ["deck-hardware", "hinge", "ss316", "marine"],
+      "tags": [
+        "deck-hardware",
+        "hinge",
+        "ss316",
+        "marine"
+      ],
       "disclaimer": "Verify dimensions before order."
     },
     {
@@ -1565,7 +2637,9 @@
       "name_tr": "Marin Halat Çelnesi 200mm, SS316",
       "brand": "Generic Marine",
       "partNumber": "CLEAT-200-316",
-      "alternativePartNumbers": ["MOORING-CLEAT-200"],
+      "alternativePartNumbers": [
+        "MOORING-CLEAT-200"
+      ],
       "category": "deck-mechanical",
       "category_slug": "general-marine",
       "subcategory_slug": "deck-mechanical",
@@ -1574,9 +2648,22 @@
       "description_tr": "200mm boynuz çelne 316 paslanmaz — bot güvertesi ve küçük tekne bağlama.",
       "longDescription": "Through-bolt with backing plate. Marine 316 SS finish.",
       "image": "/assets/supply/cleat-200-316.jpg",
-      "specs": { "voltage": "n/a", "current": "n/a", "power": "n/a", "frequency": "n/a", "ip": "n/a", "tempRange": "ambient", "weight": "0.9 kg" },
-      "applications": ["Boat deck mooring", "Service launch cleat"],
-      "compatibleSystems": ["Standard deck pads"],
+      "specs": {
+        "voltage": "n/a",
+        "current": "n/a",
+        "power": "n/a",
+        "frequency": "n/a",
+        "ip": "n/a",
+        "tempRange": "ambient",
+        "weight": "0.9 kg"
+      },
+      "applications": [
+        "Boat deck mooring",
+        "Service launch cleat"
+      ],
+      "compatibleSystems": [
+        "Standard deck pads"
+      ],
       "availability": "in-stock",
       "in_stock": true,
       "source": "amazon",
@@ -1584,7 +2671,12 @@
       "equivalents": [],
       "deliveryEstimate": "24-72h ex stock",
       "imageHint": "Polished marine horn cleat.",
-      "tags": ["deck-hardware", "cleat", "mooring", "ss316"],
+      "tags": [
+        "deck-hardware",
+        "cleat",
+        "mooring",
+        "ss316"
+      ],
       "disclaimer": "For working loads >2T, confirm SWL rating."
     }
   ]
