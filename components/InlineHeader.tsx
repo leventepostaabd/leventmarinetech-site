@@ -6,6 +6,7 @@ import { usePathname } from 'next/navigation';
 import { AnimatePresence, motion } from 'framer-motion';
 import LocaleToggle from './LocaleToggle';
 import LeventLogo from './LeventLogo';
+import { SITE } from '@/lib/site';
 import { whatsappUrl } from '@/lib/whatsapp';
 import { ct } from '@/lib/i18n-client';
 
@@ -192,8 +193,8 @@ export default function InlineHeader({ locale, variant = 'inline' }: { locale: L
                     {ct(locale, 'nav.emergency')}
                   </div>
                   <div className="flex flex-col gap-2 text-[14px]">
-                    <a href="tel:+16193840403" className="text-white no-underline hover:text-amber-300">
-                      📞 +1 619 384 04 03
+                    <a href={`tel:${SITE.phone.replace(/\s/g, '')}`} className="text-white no-underline hover:text-amber-300">
+                      📞 {SITE.phone}
                     </a>
                     <a href={whatsappUrl({ locale, intent: 'general' })} className="text-white no-underline hover:text-amber-300" target="_blank" rel="noreferrer noopener">
                       💬 WhatsApp · 24/7
