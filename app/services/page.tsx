@@ -7,9 +7,9 @@ import { pick } from '@/lib/i18n-client';
 import CinematicStage, { type StageGroup } from '@/components/CinematicStage';
 
 export const metadata: Metadata = {
-  title: 'Marine Electrical Service — 19 Systems, 24/7 Worldwide | Levent Marine',
+  title: 'Marine Electrical Service — 24/7 Worldwide | Levent Marine',
   description:
-    'Pick the system that has the problem — generator, BWTS, fire alarm, bridge nav, PLC, crane, and 13 more. Three quick questions, then our next available technician calls you within 1 hour.',
+    'Pick the system that has the problem — generator, BWTS, PLC, crane and other electrical systems. Three quick questions, then our next available technician calls you within 1 hour.',
   alternates: { canonical: '/services' }
 };
 
@@ -23,12 +23,12 @@ const CATEGORIES: { en: string; tr: string; slugs: string[] }[] = [
   {
     en: 'Navigation & Comms',
     tr: 'Seyir & Haberleşme',
-    slugs: ['bridge-navigation', 'gmdss-communication', 'cctv-vdr']
+    slugs: ['gmdss-communication', 'cctv-vdr']
   },
   {
-    en: 'Safety & Fire',
-    tr: 'Emniyet & Yangın',
-    slugs: ['fire-alarm', 'smoke-detection', 'water-mist-system', 'bilge-level']
+    en: 'Safety Systems',
+    tr: 'Emniyet Sistemleri',
+    slugs: ['water-mist-system', 'bilge-level']
   },
   {
     en: 'Automation & HVAC',
