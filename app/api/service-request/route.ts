@@ -116,6 +116,7 @@ export async function POST(req: Request) {
   if (v2.success) {
     const d = v2.data;
     const service = getService(d.system_slug);
+    if (!service) return NextResponse.json({ error: 'Service not available' }, { status: 422 });
     const urgency = whenToUrgency(d.when);
 
     // Derive the legacy `problem_category` from the system, so the existing
@@ -228,6 +229,10 @@ export async function POST(req: Request) {
 
   // ============ V1 PATH — legacy 7-step flow (back-compat) ============
   const d = v1!.data!;
+  const excluded = /consilium|salwico|fire[ -]?(alarm|detection)|smoke[ -]?detection|bridge[ -]?navigation|gas[ -]?detection|emission[ -]?monitoring/i;
+  if (excluded.test(`${d.service ?? ''} ${d.problemCategory ?? ''}`)) {
+    return NextResponse.json({ error: 'Service not available' }, { status: 422 });
+  }
   const { data: row, error } = await supabase
     .from('service_requests')
     .insert({
